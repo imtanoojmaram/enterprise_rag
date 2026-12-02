@@ -1,0 +1,261 @@
+{
+  "metadata": {
+    "doc_id": "DOC-001",
+    "file_name": "DOC-001_MSA_2023_v1.txt",
+    "repository": "enterprise-legal-cms",
+    "folder_path": "/Legal/Contracts",
+    "document_type": "Legal",
+    "department": "Legal",
+    "created_at": "2023-02-01T09:00:00Z",
+    "modified_at": "2023-02-01T09:00:00Z",
+    "effective_date": "2023-02-01",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "legal_counsel",
+      "finance_analyst",
+      "eng_lead"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.96,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.98,
+    "ocr_mean_word_conf": 0.99
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 8730626860955917939,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        },
+        {
+          "$ref": "#/texts/9"
+        },
+        {
+          "$ref": "#/texts/10"
+        },
+        {
+          "$ref": "#/texts/11"
+        },
+        {
+          "$ref": "#/texts/12"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "MASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")",
+        "text": "MASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Scope of Services",
+        "text": "1. Scope of Services",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Vendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).",
+        "text": "Vendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs)."
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Term and Termination",
+        "text": "2. Term and Termination",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2.1 Initial Term",
+        "text": "2.1 Initial Term",
+        "level": 2
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "This Agreement remains in effect for three (3) years from the Effective Date.",
+        "text": "This Agreement remains in effect for three (3) years from the Effective Date."
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2.2 Termination for Convenience",
+        "text": "2.2 Termination for Convenience",
+        "level": 2
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Either party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party.",
+        "text": "Either party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party."
+      },
+      {
+        "self_ref": "#/texts/8",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "3. Limitation of Liability",
+        "text": "3. Limitation of Liability",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/9",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "3.1 General Liability Cap",
+        "text": "3.1 General Liability Cap",
+        "level": 2
+      },
+      {
+        "self_ref": "#/texts/10",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Except for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).",
+        "text": "Except for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000)."
+      },
+      {
+        "self_ref": "#/texts/11",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "4. Governing Law",
+        "text": "4. Governing Law",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/12",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict-of-law principles.",
+        "text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict-of-law principles."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

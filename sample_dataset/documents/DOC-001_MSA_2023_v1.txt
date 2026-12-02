@@ -1,0 +1,17 @@
+MASTER SERVICES AGREEMENT (MSA-2023)
+Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01
+Parties: Enterprise Corp ("Client") and NorthStar Cloud Solutions ("Vendor")
+
+1. Scope of Services
+Vendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).
+
+2. Term and Termination
+2.1 Initial Term: This Agreement remains in effect for three (3) years from the Effective Date.
+2.2 Termination for Convenience: Either party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party.
+
+3. Limitation of Liability
+3.1 General Liability Cap: Except for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).
+
+4. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict-of-law principles.
+

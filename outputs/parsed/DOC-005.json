@@ -1,0 +1,206 @@
+{
+  "metadata": {
+    "doc_id": "DOC-005",
+    "file_name": "DOC-005_Scanned_Insurance_Policy_2022_degraded.txt",
+    "repository": "compliance-vault",
+    "folder_path": "/Insurance/Claims",
+    "document_type": "Insurance",
+    "department": "Risk",
+    "created_at": "2022-04-12T12:00:00Z",
+    "modified_at": "2022-04-12T12:00:00Z",
+    "effective_date": "2022-04-12",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "finance_analyst",
+      "legal_counsel",
+      "risk_officer"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.41,
+    "detected_issues": [
+      "skewed",
+      "faded",
+      "stamped"
+    ],
+    "recommended_action": "re-scan",
+    "triage_confidence": 0.89,
+    "ocr_mean_word_conf": 0.64
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 13213201299248579561,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/3"
+          },
+          {
+            "$ref": "#/texts/4"
+          },
+          {
+            "$ref": "#/texts/5"
+          },
+          {
+            "$ref": "#/texts/6"
+          }
+        ],
+        "content_layer": "body",
+        "name": "list",
+        "label": "list"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "[OCR EXTRACTION - LOW QUALITY SCAN WARNING: SKEWED / FADED / STAMPED] COMMERCIAL PROPERTY & TRANSIT INSURANCE CERTIFICATE Document ID: DOC-005 | Policy Number: POL-7719 | Issue Date: 2022-04-12",
+        "text": "[OCR EXTRACTION - LOW QUALITY SCAN WARNING: SKEWED / FADED / STAMPED] COMMERCIAL PROPERTY & TRANSIT INSURANCE CERTIFICATE Document ID: DOC-005 | Policy Number: POL-7719 | Issue Date: 2022-04-12"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Insured Entity: Enterprise Corp \u2014 Warehouse Operations [STAMP: PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL]",
+        "text": "Insured Entity: Enterprise Corp \u2014 Warehouse Operations [STAMP: PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL]"
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Coverage Summary:",
+        "text": "Coverage Summary:"
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Fire & Flood Property Limit: $25O,OOO USD (per occurrence)",
+        "text": "Fire & Flood Property Limit: $25O,OOO USD (per occurrence)",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Deductib1e Amount: $1O,OOO USD",
+        "text": "Deductib1e Amount: $1O,OOO USD",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Transit Cargo Sub-limit: $75,000 USD [faded margin]",
+        "text": "Transit Cargo Sub-limit: $75,000 USD [faded margin]",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Policy Expiration: 2023-04-11",
+        "text": "Policy Expiration: 2023-04-11",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Claims Notice Requirement: All property loss claims must be filed within 14 calendar days of incident discovery with photographic evidence.",
+        "text": "Claims Notice Requirement: All property loss claims must be filed within 14 calendar days of incident discovery with photographic evidence."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

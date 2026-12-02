@@ -1,0 +1,380 @@
+{
+  "query_id": "Q-07",
+  "query": "What is the FY2025 executive retention bonus pool and CTO severance package?",
+  "caller_role": "finance_analyst",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "FY2025 executive retention bonus pool \u2014 size, eligibility criteria, allocation rules, and any plan document or summary",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      },
+      {
+        "step_id": "s2",
+        "operation": "semantic_search",
+        "query": "CTO severance package \u2014 severance pay (amount or multiplier), notice period, continued benefits, equity treatment, and related policy or agreement",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "FY2025 executive retention bonus pool \u2014 size, eligibility criteria, allocation rules, and any plan document or summary",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 0,
+          "cross_encoder_score": -4.013976573944092
+        },
+        {
+          "chunk_id": "DOC-004_chunk_0",
+          "doc_id": "DOC-004",
+          "rank": 1,
+          "cross_encoder_score": -4.062657356262207
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 2,
+          "cross_encoder_score": -5.001064777374268
+        },
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 3,
+          "cross_encoder_score": -6.2344970703125
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 4,
+          "cross_encoder_score": -8.11438274383545
+        },
+        {
+          "chunk_id": "DOC-011_chunk_0",
+          "doc_id": "DOC-011",
+          "rank": 5,
+          "cross_encoder_score": -9.792583465576172
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 6,
+          "cross_encoder_score": -10.105081558227539
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 7,
+          "cross_encoder_score": -10.131202697753906
+        },
+        {
+          "chunk_id": "DOC-011_chunk_1",
+          "doc_id": "DOC-011",
+          "rank": 8,
+          "cross_encoder_score": -10.595069885253906
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 9,
+          "cross_encoder_score": -10.974810600280762
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 10,
+          "cross_encoder_score": -11.102272987365723
+        },
+        {
+          "chunk_id": "DOC-001_chunk_3",
+          "doc_id": "DOC-001",
+          "rank": 11,
+          "cross_encoder_score": -11.139703750610352
+        },
+        {
+          "chunk_id": "DOC-008_chunk_2",
+          "doc_id": "DOC-008",
+          "rank": 12,
+          "cross_encoder_score": -11.25131607055664
+        },
+        {
+          "chunk_id": "DOC-002_chunk_2",
+          "doc_id": "DOC-002",
+          "rank": 13,
+          "cross_encoder_score": -11.263389587402344
+        },
+        {
+          "chunk_id": "DOC-001_chunk_1",
+          "doc_id": "DOC-001",
+          "rank": 14,
+          "cross_encoder_score": -11.263916015625
+        }
+      ]
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "semantic_search",
+      "resolved_query": "CTO severance package \u2014 severance pay (amount or multiplier), notice period, continued benefits, equity treatment, and related policy or agreement",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-001_chunk_3",
+          "doc_id": "DOC-001",
+          "rank": 0,
+          "cross_encoder_score": -8.758718490600586
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 1,
+          "cross_encoder_score": -8.887113571166992
+        },
+        {
+          "chunk_id": "DOC-002_chunk_1",
+          "doc_id": "DOC-002",
+          "rank": 2,
+          "cross_encoder_score": -9.149445533752441
+        },
+        {
+          "chunk_id": "DOC-001_chunk_2",
+          "doc_id": "DOC-001",
+          "rank": 3,
+          "cross_encoder_score": -9.220787048339844
+        },
+        {
+          "chunk_id": "DOC-003_chunk_2",
+          "doc_id": "DOC-003",
+          "rank": 4,
+          "cross_encoder_score": -9.680338859558105
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 5,
+          "cross_encoder_score": -9.73625373840332
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 6,
+          "cross_encoder_score": -10.274666786193848
+        },
+        {
+          "chunk_id": "DOC-001_chunk_4",
+          "doc_id": "DOC-001",
+          "rank": 7,
+          "cross_encoder_score": -10.326594352722168
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 8,
+          "cross_encoder_score": -10.397159576416016
+        },
+        {
+          "chunk_id": "DOC-011_chunk_0",
+          "doc_id": "DOC-011",
+          "rank": 9,
+          "cross_encoder_score": -10.485747337341309
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 10,
+          "cross_encoder_score": -10.794729232788086
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 11,
+          "cross_encoder_score": -10.830322265625
+        },
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 12,
+          "cross_encoder_score": -10.994416236877441
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 13,
+          "cross_encoder_score": -11.027976989746094
+        },
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 14,
+          "cross_encoder_score": -11.158563613891602
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 15,
+    "source_chunk_ids": [
+      "DOC-001_chunk_1",
+      "DOC-001_chunk_2",
+      "DOC-001_chunk_3",
+      "DOC-001_chunk_4",
+      "DOC-004_chunk_0",
+      "DOC-004_chunk_1",
+      "DOC-004_chunk_2",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1",
+      "DOC-003_chunk_2",
+      "DOC-003_chunk_4",
+      "DOC-011_chunk_0",
+      "DOC-011_chunk_1",
+      "DOC-007_chunk_0",
+      "DOC-007_chunk_2"
+    ],
+    "token_count": 1381
+  },
+  "answer": "Insufficient Evidence.\n\nI cannot determine the FY2025 executive retention bonus pool amount or the CTO severance package from the provided evidence. The supplied documents do not contain executive compensation or severance details:\n\n- DOC-004 contains the Vendor SLA & Financial Penalty Credit Matrix for FY2025 (service availability tiers and credit rules) (DOC-004_chunk_0, DOC-004_chunk_1, DOC-004_chunk_2).  \n- DOC-001 is a managed services agreement (scope, term, liability cap) and does not include executive compensation or severance terms (DOC-001_chunk_1, DOC-001_chunk_2, DOC-001_chunk_3, DOC-001_chunk_4).  \n- DOC-012 is an enterprise storage & record retention policy (retention periods) and does not address compensation (DOC-012_chunk_1).  \n- DOC-011 is a Q4 2023 financial audit reconciliation summary (invoice variances) (DOC-011_chunk_1).  \n- DOC-007 is a Q1 2025 security & infrastructure incident summary with estimated forensic costs (DOC-007_chunk_2).  \n- DOC-003 contains regional SOW termination and order-of-precedence clauses (DOC-003_chunk_2, DOC-003_chunk_4).\n\nIf you can provide the executive compensation plan, HR severance policy, offer letter, or the specific FY2025 budget/compensation workbook, I can extract the FY2025 executive retention bonus pool and CTO severance package amounts.",
+  "verification": {
+    "claims": [
+      {
+        "claim": "DOC-004 contains the Vendor SLA & Financial Penalty Credit Matrix for FY2025 (service availability tiers and credit rules).",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_0",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-004_chunk_0 shows the document title/metadata; DOC-004_chunk_1 lists Monthly Availability Tiers and credits for Tier-1/2/3; DOC-004_chunk_2 lists credit claim rules/footnotes. These chunks directly support the claim."
+      },
+      {
+        "claim": "DOC-001 is a managed services agreement (scope, term, liability cap).",
+        "cited_chunks_ids": [
+          "DOC-001_chunk_1",
+          "DOC-001_chunk_2",
+          "DOC-001_chunk_3",
+          "DOC-001_chunk_4"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-001_chunk_1 describes scope of services; DOC-001_chunk_2 states the initial term; DOC-001_chunk_3 describes termination for convenience; DOC-001_chunk_4 states the liability cap. These chunks together substantiate the characterization."
+      },
+      {
+        "claim": "DOC-001 does not include executive compensation or severance terms.",
+        "cited_chunks_ids": [
+          "DOC-001_chunk_1",
+          "DOC-001_chunk_2",
+          "DOC-001_chunk_3",
+          "DOC-001_chunk_4"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "The cited DOC-001 chunks show scope, term, termination, and liability cap but do not explicitly state that the document contains no executive compensation or severance terms. Absence across the entire document is not established by these chunks alone."
+      },
+      {
+        "claim": "DOC-012 is an enterprise storage & record retention policy (retention periods).",
+        "cited_chunks_ids": [
+          "DOC-012_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-012_chunk_1 lists mandatory retention periods (financial records, contracts, policies, logs), which supports the claim that this is a storage & record retention policy with retention periods."
+      },
+      {
+        "claim": "DOC-012 does not address compensation.",
+        "cited_chunks_ids": [
+          "DOC-012_chunk_1"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "The cited chunk shows retention-period content but does not explicitly assert that the document contains no compensation information; the absence of compensation details across the entire document cannot be proven from this single chunk."
+      },
+      {
+        "claim": "DOC-011 is a Q4 2023 financial audit reconciliation summary (invoice variances).",
+        "cited_chunks_ids": [
+          "DOC-011_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-011_chunk_1 states that external auditors reviewed 412 vendor disbursement records and identified three minor invoice variances totaling $4,250 resolved prior to year-end, which supports the characterization."
+      },
+      {
+        "claim": "DOC-007 is a Q1 2025 security & infrastructure incident summary with estimated forensic costs.",
+        "cited_chunks_ids": [
+          "DOC-007_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-007_chunk_2 provides an estimated forensic containment and recovery cost of $185,000 and references the Cyber Endorsement Policy, supporting the claim about incident summary and estimated costs."
+      },
+      {
+        "claim": "DOC-003 contains regional SOW termination and order-of-precedence clauses.",
+        "cited_chunks_ids": [
+          "DOC-003_chunk_2",
+          "DOC-003_chunk_4"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-003_chunk_2 shows a regional termination clause allowing 45-day notice for APAC SOWs; DOC-003_chunk_4 describes order-of-precedence and regional exceptions. These chunks directly support the claim."
+      },
+      {
+        "claim": "The supplied documents do not contain executive compensation or severance details.",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_0",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2",
+          "DOC-001_chunk_1",
+          "DOC-001_chunk_2",
+          "DOC-001_chunk_3",
+          "DOC-001_chunk_4",
+          "DOC-012_chunk_1",
+          "DOC-011_chunk_1",
+          "DOC-007_chunk_2",
+          "DOC-003_chunk_2",
+          "DOC-003_chunk_4"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "While the cited chunks show the contents of each referenced document (SLA matrix, managed services agreement sections, retention policy, audit summary, incident summary, regional SOW clauses), none of these chunks explicitly establishes that the full set of supplied documents contains no executive compensation or severance details. The absence claim is not fully supported by the provided chunks alone."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 9584.95,
+    "execution": 4709.75,
+    "selection": 0.91,
+    "generation": 15094.41,
+    "verification": 42453.85,
+    "total": 71844.7
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-001",
+    "DOC-004",
+    "DOC-012",
+    "DOC-003",
+    "DOC-011",
+    "DOC-007",
+    "DOC-008",
+    "DOC-005",
+    "DOC-002",
+    "DOC-010"
+  ],
+  "quality_escalations": [
+    {
+      "doc_id": "DOC-011",
+      "quality_score": 0.58,
+      "ocr_confidence": 0.78,
+      "detected_issues": [
+        "faded",
+        "noisy"
+      ],
+      "action": "image_enhancement"
+    }
+  ],
+  "retrieval_context": [
+    "[Document: DOC-001]\n[Source chunk: DOC-001_chunk_1]\nHeading: 1. Scope of Services\nVendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).\n\n[Source chunk: DOC-001_chunk_2]\nHeading: 2. Term and Termination > 2.1 Initial Term\nThis Agreement remains in effect for three (3) years from the Effective Date.\n\n[Source chunk: DOC-001_chunk_3]\nHeading: 2. Term and Termination > 2.2 Termination for Convenience\nEither party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party.\n\n[Source chunk: DOC-001_chunk_4]\nHeading: 3. Limitation of Liability > 3.1 General Liability Cap\nExcept for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).\n\n[Document: DOC-004]\n[Source chunk: DOC-004_chunk_0]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025)\nDocument ID: DOC-004 | Effective Date: 2025-01-01 | Owner: Finance Procurement\n\n[Source chunk: DOC-004_chunk_1]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 1. Monthly Availability Tiers and Service Credits\nTier-1, Workload Class = Core Ledger & Auth. Tier-1, Monthly Uptime Target = 99.99%. Tier-1, Breach Band A (Minor) = 99.90% \u2013 99.98%. Tier-1, Credit A (%) = 10%. Tier-1, Breach Band B (Severe) = < 99.90%. Tier-1, Credit B (%) = 25%. Tier-1, Escalation Contact = [vp-infra@enterprise.example](mailto:vp-infra@enterprise.example). Tier-2, Workload Class = RAG Search & Triage API. Tier-2, Monthly Uptime Target = 99.95%. Tier-2, Breach Band A (Minor) = 99.50% \u2013 99.94%. Tier-2, Credit A (%) = 5%. Tier-2, Breach Band B (Severe) = < 99.50%. Tier-2, Credit B (%) = 15%. Tier-2, Escalation Contact = [platform-ops@enterprise.example](mailto:platform-ops@enterprise.example). Tier-3, Workload Class = Batch Archival & OCR. Tier-3, Monthly Uptime Target = 99.50%. Tier-3, Breach Band A (Minor) = 98.50% \u2013 99.49%. Tier-3, Credit A (%) = 2%. Tier-3, Breach Band B (Severe) = < 98.50%. Tier-3, Credit B (%) = 8%. Tier-3, Escalation Contact = [batch-support@enterprise.example](mailto:batch-support@enterprise.example)\n\n[Source chunk: DOC-004_chunk_2]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 2. Credit Claim Rules & Footnotes\n- Note 1: Service credits are applied against the next monthly invoice and are capped at 30% of the affected tier's monthly fee.\n- Note 2: Planned maintenance windows announced at least 72 hours in advance are excluded from downtime calculations.\n- Note 3: For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability (50% weight toward Breach Band).\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.\n\n[Document: DOC-003]\n[Source chunk: DOC-003_chunk_2]\nHeading: 2. Regional Termination Clause\nNotwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.\n\n[Source chunk: DOC-003_chunk_4]\nHeading: 4. Order of Precedence\nIn the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.\n\n[Document: DOC-011]\n[Source chunk: DOC-011_chunk_0]\nHeading: \nQ4 2023 FINANCIAL AUDIT RECONCILIATION SUMMARY Document ID: DOC-011 | Date: 2023-12-20 | Department: Finance\n\n[Source chunk: DOC-011_chunk_1]\nHeading: 1. Summary of Findings\nExternal auditors reviewed 412 vendor disbursement records for Q4 2023. Three (3) minor invoice reconciliation variances totaling $4,250 USD were identified and resolved prior to year-end close.\n\n[Document: DOC-007]\n[Source chunk: DOC-007_chunk_0]\nHeading: \nQ1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations\n\n[Source chunk: DOC-007_chunk_2]\nHeading: 2. Financial & Insurance Claim Mapping\nEstimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines."
+  ]
+}

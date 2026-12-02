@@ -1,0 +1,62 @@
+{
+  "query_id": "Q-05",
+  "query": "Which folders contain documents with quality_score below 0.60, and how many unique (non-duplicate) low-quality documents exist across the corpus?",
+  "caller_role": "legal_counsel",
+  "plan": {
+    "intent": "analytics",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "metadata_aggregate",
+        "query": "List folders that contain documents with quality_score < 0.60 and return the count of such documents per folder.",
+        "depends_on": [],
+        "aggregation_op": "count_by_folder",
+        "filters": {
+          "quality_lt": 0.6,
+          "quality_gte": null,
+          "document_type": null,
+          "created_years": null,
+          "exclude_classifications": null
+        }
+      },
+      {
+        "step_id": "s2",
+        "operation": "metadata_aggregate",
+        "query": "Count unique (non-duplicate) documents across the entire corpus with quality_score < 0.60.",
+        "depends_on": [],
+        "aggregation_op": "count_unique_documents",
+        "filters": {
+          "quality_lt": 0.6,
+          "quality_gte": null,
+          "document_type": null,
+          "created_years": null,
+          "exclude_classifications": null
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "metadata_aggregate",
+      "filters": {
+        "quality_lt": 0.6
+      }
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "metadata_aggregate",
+      "filters": {
+        "quality_lt": 0.6
+      }
+    }
+  ],
+  "context": null,
+  "answer": null,
+  "verification": null,
+  "latency_ms": {
+    "planning": 24152.17,
+    "execution": 10.32,
+    "total": 24162.6
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "queries_evaluated": 12,
+  "retrieval": {
+    "recall_at_10": 1.0,
+    "mrr_at_10": 0.7261904761904762
+  },
+  "latency_ms": {
+    "p50": 47949.475,
+    "p95": 99642.06499999997
+  },
+  "claim_entailment_rate": 0.8695652173913043,
+  "acl_retrieval_violations": {},
+  "llm_judge": {
+    "abstention_mean_score": 0.9870346126266077,
+    "contradiction_mean_score": 0.9804088581785586
+  }
+}

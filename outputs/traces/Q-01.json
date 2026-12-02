@@ -1,0 +1,365 @@
+{
+  "query_id": "Q-01",
+  "query": "What is the current written termination notice period and liability cap under our NorthStar Cloud Solutions agreements, and are there any conflicting terms across active documents?",
+  "caller_role": "legal_counsel",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "Retrieve all NorthStar Cloud Solutions master agreements and related contracts that specify a written termination notice period. For each document, return the document title/ID, execution or effective date if present, the exact clause text mentioning termination or written notice (e.g., 'termination for convenience', 'termination for cause', 'written notice'), and any qualifiers or conditions (e.g., notice to a particular party, cure periods, shorter/longer notice for specific events). Prioritize agreements that appear currently in effect (indicated by execution/effective dates or explicit status language in the document).",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      },
+      {
+        "step_id": "s2",
+        "operation": "semantic_search",
+        "query": "Retrieve all NorthStar Cloud Solutions master agreements and related contracts that specify a liability cap or limitation of liability. For each document, return the document title/ID, execution or effective date if present, the exact clause text for the liability cap or limitation of liability (including monetary amounts, formulas, or references to insurance limits), and any carve-outs or exceptions (e.g., for IP indemnity, gross negligence, or willful misconduct). Also surface language that could create conflicts with other documents (different cap amounts, differing carve-outs, or scope differences). Prioritize agreements that appear currently in effect.",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "Retrieve all NorthStar Cloud Solutions master agreements and related contracts that specify a written termination notice period. For each document, return the document title/ID, execution or effective date if present, the exact clause text mentioning termination or written notice (e.g., 'termination for convenience', 'termination for cause', 'written notice'), and any qualifiers or conditions (e.g., notice to a particular party, cure periods, shorter/longer notice for specific events). Prioritize agreements that appear currently in effect (indicated by execution/effective dates or explicit status language in the document).",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-002_chunk_0",
+          "doc_id": "DOC-002",
+          "rank": 0,
+          "cross_encoder_score": 2.6654930114746094
+        },
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 1,
+          "cross_encoder_score": 2.3676869869232178
+        },
+        {
+          "chunk_id": "DOC-003_chunk_0",
+          "doc_id": "DOC-003",
+          "rank": 2,
+          "cross_encoder_score": 2.348036527633667
+        },
+        {
+          "chunk_id": "DOC-003_chunk_2",
+          "doc_id": "DOC-003",
+          "rank": 3,
+          "cross_encoder_score": -2.1209802627563477
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 4,
+          "cross_encoder_score": -2.7231173515319824
+        },
+        {
+          "chunk_id": "DOC-002_chunk_1",
+          "doc_id": "DOC-002",
+          "rank": 5,
+          "cross_encoder_score": -3.1670889854431152
+        },
+        {
+          "chunk_id": "DOC-001_chunk_3",
+          "doc_id": "DOC-001",
+          "rank": 6,
+          "cross_encoder_score": -3.968458890914917
+        },
+        {
+          "chunk_id": "DOC-001_chunk_2",
+          "doc_id": "DOC-001",
+          "rank": 7,
+          "cross_encoder_score": -4.577811241149902
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 8,
+          "cross_encoder_score": -4.650930404663086
+        },
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 9,
+          "cross_encoder_score": -6.047976493835449
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 10,
+          "cross_encoder_score": -6.128267288208008
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 11,
+          "cross_encoder_score": -6.5491533279418945
+        },
+        {
+          "chunk_id": "DOC-010_chunk_3",
+          "doc_id": "DOC-010",
+          "rank": 12,
+          "cross_encoder_score": -6.792325973510742
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 13,
+          "cross_encoder_score": -6.986400604248047
+        },
+        {
+          "chunk_id": "DOC-009_chunk_3",
+          "doc_id": "DOC-009",
+          "rank": 14,
+          "cross_encoder_score": -7.243810176849365
+        }
+      ]
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "semantic_search",
+      "resolved_query": "Retrieve all NorthStar Cloud Solutions master agreements and related contracts that specify a liability cap or limitation of liability. For each document, return the document title/ID, execution or effective date if present, the exact clause text for the liability cap or limitation of liability (including monetary amounts, formulas, or references to insurance limits), and any carve-outs or exceptions (e.g., for IP indemnity, gross negligence, or willful misconduct). Also surface language that could create conflicts with other documents (different cap amounts, differing carve-outs, or scope differences). Prioritize agreements that appear currently in effect.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-003_chunk_0",
+          "doc_id": "DOC-003",
+          "rank": 0,
+          "cross_encoder_score": 1.7847580909729004
+        },
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 1,
+          "cross_encoder_score": 1.6431282758712769
+        },
+        {
+          "chunk_id": "DOC-002_chunk_0",
+          "doc_id": "DOC-002",
+          "rank": 2,
+          "cross_encoder_score": 0.4960503578186035
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 3,
+          "cross_encoder_score": -2.4204349517822266
+        },
+        {
+          "chunk_id": "DOC-001_chunk_4",
+          "doc_id": "DOC-001",
+          "rank": 4,
+          "cross_encoder_score": -3.0002872943878174
+        },
+        {
+          "chunk_id": "DOC-002_chunk_2",
+          "doc_id": "DOC-002",
+          "rank": 5,
+          "cross_encoder_score": -3.325852632522583
+        },
+        {
+          "chunk_id": "DOC-001_chunk_1",
+          "doc_id": "DOC-001",
+          "rank": 6,
+          "cross_encoder_score": -5.073287010192871
+        },
+        {
+          "chunk_id": "DOC-003_chunk_3",
+          "doc_id": "DOC-003",
+          "rank": 7,
+          "cross_encoder_score": -5.183748722076416
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 8,
+          "cross_encoder_score": -6.157225608825684
+        },
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 9,
+          "cross_encoder_score": -6.799233436584473
+        },
+        {
+          "chunk_id": "DOC-004_chunk_0",
+          "doc_id": "DOC-004",
+          "rank": 10,
+          "cross_encoder_score": -7.086210250854492
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 11,
+          "cross_encoder_score": -7.202401638031006
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 12,
+          "cross_encoder_score": -7.350269794464111
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 13,
+          "cross_encoder_score": -7.466744422912598
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 14,
+          "cross_encoder_score": -7.489949703216553
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 18,
+    "source_chunk_ids": [
+      "DOC-003_chunk_0",
+      "DOC-003_chunk_2",
+      "DOC-003_chunk_3",
+      "DOC-003_chunk_4",
+      "DOC-001_chunk_0",
+      "DOC-001_chunk_1",
+      "DOC-001_chunk_2",
+      "DOC-001_chunk_3",
+      "DOC-001_chunk_4",
+      "DOC-002_chunk_0",
+      "DOC-002_chunk_1",
+      "DOC-002_chunk_2",
+      "DOC-010_chunk_0",
+      "DOC-010_chunk_3",
+      "DOC-008_chunk_0",
+      "DOC-008_chunk_1",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1"
+    ],
+    "token_count": 1228
+  },
+  "answer": "Short answers\n- Current global (Master) written termination-for-convenience notice: 60 calendar days (Amendment No.1). [DOC-002_chunk_1]\n- Current global aggregate Vendor liability cap: $150,000 (Amendment No.1). [DOC-002_chunk_2]\n- Regional (APAC SOW) exceptions: termination-for-convenience for that SOW = 45 calendar days; APAC-specific liability sub-cap = $100,000. [DOC-003_chunk_2] [DOC-003_chunk_3]\n\nAre there conflicting terms across active documents?\n- Yes \u2014 there are inconsistent/variant terms between the amended MSA and the APAC SOW:\n  - Termination notice: Amended MSA sets 60 days, whereas the APAC SOW expressly provides for 45 days \"notwithstanding Section 2.2\" of the MSA. [DOC-002_chunk_1] [DOC-003_chunk_2]\n  - Liability cap: Amended MSA sets the aggregate cap at $150,000, while the APAC SOW establishes a regional liability sub-cap of $100,000 for incidents isolated to APAC. That is a variance from the global cap (a lower regional sub-cap). [DOC-002_chunk_2] [DOC-003_chunk_3]\n\nNotes on precedence and next step:\n- The Amendment document states it supersedes the original MSA clauses it amends (2.2 and 3.1). [DOC-002_chunk_0]\n- The APAC SOW includes an Order of Precedence and explicitly notes regional operational exceptions and that \"legal counsel must review any variance in notice period or liability cap prior to termination.\" This indicates the SOW intends the regional exceptions to apply but also directs legal review. [DOC-003_chunk_4]\n- Recommended action (per the documents\u2019 own instruction): legal review to confirm which term governs in practice for APAC matters and to document/approve the variance before relying on either notice period or cap. [DOC-003_chunk_4]\n\nIf you want, I can draft language confirming which term should govern (e.g., approval to apply the SOW exceptions for APAC) or prepare a short memo/redline for signature to resolve the variance.",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Current global (Master) written termination-for-convenience notice: 60 calendar days (Amendment No.1).",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-002_chunk_1 replaces Section 2.2 with language stating termination for convenience requires sixty (60) calendar days prior written notice, which directly supports the claim."
+      },
+      {
+        "claim": "Current global aggregate Vendor liability cap: $150,000 (Amendment No.1).",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-002_chunk_2 amends Section 3.1 to increase the Vendor's aggregate cumulative liability cap to one hundred fifty thousand US dollars ($150,000), directly supporting the claim."
+      },
+      {
+        "claim": "Regional (APAC SOW) exception: termination-for-convenience for that SOW = 45 calendar days.",
+        "cited_chunks_ids": [
+          "DOC-003_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-003_chunk_2 states 'either party may terminate this APAC SOW upon forty-five (45) calendar days written notice,' which directly supports the claim."
+      },
+      {
+        "claim": "Regional (APAC SOW) exception: APAC-specific liability sub-cap = $100,000.",
+        "cited_chunks_ids": [
+          "DOC-003_chunk_3"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-003_chunk_3 sets the Vendor's regional liability sub-cap for APAC incidents at one hundred thousand US dollars ($100,000), directly supporting the claim."
+      },
+      {
+        "claim": "There are inconsistent/variant terms between the amended MSA and the APAC SOW (i.e., conflicting terms across active documents).",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_1",
+          "DOC-003_chunk_2",
+          "DOC-002_chunk_2",
+          "DOC-003_chunk_3"
+        ],
+        "verdict": "entailed",
+        "reason": "The cited chunks show the amended MSA prescribes 60-day termination notice and a $150,000 aggregate cap (DOC-002_chunk_1, DOC-002_chunk_2), while the APAC SOW prescribes a 45-day notice and a $100,000 regional sub-cap (DOC-003_chunk_2, DOC-003_chunk_3), which constitutes inconsistent/variant terms."
+      },
+      {
+        "claim": "Termination notice: Amended MSA sets 60 days, whereas the APAC SOW expressly provides for 45 days 'notwithstanding Section 2.2' of the MSA.",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_1",
+          "DOC-003_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-002_chunk_1 sets the amended MSA termination notice to sixty (60) days; DOC-003_chunk_2 begins with 'Notwithstanding Section 2.2 of the Master Services Agreement' and sets the APAC SOW notice to forty-five (45) days, directly supporting the claim."
+      },
+      {
+        "claim": "Liability cap: Amended MSA sets the aggregate cap at $150,000, while the APAC SOW establishes a regional liability sub-cap of $100,000 for incidents isolated to APAC (a lower regional sub-cap).",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_2",
+          "DOC-003_chunk_3"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-002_chunk_2 amends the MSA cap to $150,000; DOC-003_chunk_3 sets a $100,000 regional liability sub-cap for APAC incidents, which together support the stated variance."
+      },
+      {
+        "claim": "The Amendment document states it supersedes the original MSA clauses it amends (2.2 and 3.1).",
+        "cited_chunks_ids": [
+          "DOC-002_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-002_chunk_0 includes 'Supersedes: DOC-001 (Clauses 2.2 and 3.1)', directly indicating the Amendment supersedes those original clauses."
+      },
+      {
+        "claim": "The APAC SOW includes an Order of Precedence and explicitly notes regional operational exceptions and that 'legal counsel must review any variance in notice period or liability cap prior to termination.'",
+        "cited_chunks_ids": [
+          "DOC-003_chunk_4"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-003_chunk_4 states that the SOW specifies regional operational exceptions and instructs that legal counsel must review any variance in notice period or liability cap prior to termination, directly supporting the claim."
+      },
+      {
+        "claim": "Recommended action (per the documents\u2019 own instruction): legal review to confirm which term governs in practice for APAC matters and to document/approve the variance before relying on either notice period or cap.",
+        "cited_chunks_ids": [
+          "DOC-003_chunk_4"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-003_chunk_4 directs legal counsel to review variances in notice period or liability cap prior to termination; recommending legal review to confirm governance and document approval follows directly from that instruction."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 37717.09,
+    "execution": 5254.78,
+    "selection": 1.5,
+    "generation": 36125.78,
+    "verification": 41494.57,
+    "total": 120600.86
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-003",
+    "DOC-001",
+    "DOC-002",
+    "DOC-010",
+    "DOC-008",
+    "DOC-012",
+    "DOC-004",
+    "DOC-005",
+    "DOC-007",
+    "DOC-009"
+  ],
+  "quality_escalations": [],
+  "retrieval_context": [
+    "[Document: DOC-003]\n[Source chunk: DOC-003_chunk_0]\nHeading: \nSTATEMENT OF WORK \u2014 APAC REGIONAL EXPANSION (SOW-APAC-2025) Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15 Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)\n\n[Source chunk: DOC-003_chunk_2]\nHeading: 2. Regional Termination Clause\nNotwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.\n\n[Source chunk: DOC-003_chunk_3]\nHeading: 3. Regional Liability Sub-Cap\nFor incidents isolated to the APAC region, Vendor's regional liability sub-cap is set at one hundred thousand US dollars ($100,000), unless superseded by a mutually signed global addendum.\n\n[Source chunk: DOC-003_chunk_4]\nHeading: 4. Order of Precedence\nIn the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.\n\n[Document: DOC-001]\n[Source chunk: DOC-001_chunk_0]\nHeading: \nMASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")\n\n[Source chunk: DOC-001_chunk_1]\nHeading: 1. Scope of Services\nVendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).\n\n[Source chunk: DOC-001_chunk_2]\nHeading: 2. Term and Termination > 2.1 Initial Term\nThis Agreement remains in effect for three (3) years from the Effective Date.\n\n[Source chunk: DOC-001_chunk_3]\nHeading: 2. Term and Termination > 2.2 Termination for Convenience\nEither party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party.\n\n[Source chunk: DOC-001_chunk_4]\nHeading: 3. Limitation of Liability > 3.1 General Liability Cap\nExcept for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).\n\n[Document: DOC-002]\n[Source chunk: DOC-002_chunk_0]\nHeading: \nAMENDMENT NO. 1 TO MASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-002 | Version: 2.0 | Effective Date: 2024-06-01 Supersedes: DOC-001 (Clauses 2.2 and 3.1)\nThis Amendment No. 1 modifies the Master Services Agreement dated 2023-02-01 between Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\").\n\n[Source chunk: DOC-002_chunk_1]\nHeading: 1. Amendment to Termination Notice (Supersedes Clause 2.2 of DOC-001)\nSection 2.2 of the original Agreement is hereby deleted in its entirety and replaced with the following: \"Either party may terminate this Agreement for convenience by providing sixty (60) calendar days prior written notice.\"\n\n[Source chunk: DOC-002_chunk_2]\nHeading: 2. Amendment to Limitation of Liability (Supersedes Clause 3.1 of DOC-001)\nSection 3.1 of the original Agreement is hereby amended to increase Vendor's aggregate cumulative liability cap from $50,000 to one hundred fifty thousand US dollars ($150,000).\n\n[Document: DOC-010]\n[Source chunk: DOC-010_chunk_0]\nHeading: \nVENDOR ONBOARDING SECURITY CHECKLIST (FY2025) Document ID: DOC-010 | Department: Engineering | Effective Date: 2025-02-10\n\n[Source chunk: DOC-010_chunk_3]\nHeading: 3. Approval Status\nPending InfoSec final sign-off on MFA token lifetime.\n\n[Document: DOC-008]\n[Source chunk: DOC-008_chunk_0]\nHeading: \nCYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault\n\n[Source chunk: DOC-008_chunk_1]\nHeading: 1. Covered Cyber Perils & Sub-Limits\n- Ransomware & Extortion Sub-Limit: $500,000 USD per incident\n- Forensic Investigation & Legal Response Cap: $250,000 USD\n- Business Interruption Waiting Period: 12 hours\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold."
+  ]
+}

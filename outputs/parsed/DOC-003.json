@@ -1,0 +1,198 @@
+{
+  "metadata": {
+    "doc_id": "DOC-003",
+    "file_name": "DOC-003_SOW_APAC_2025.txt",
+    "repository": "enterprise-legal-cms",
+    "folder_path": "/Legal/Contracts",
+    "document_type": "Legal",
+    "department": "Legal",
+    "created_at": "2025-01-15T11:15:00Z",
+    "modified_at": "2025-01-15T11:15:00Z",
+    "effective_date": "2025-01-15",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "legal_counsel",
+      "finance_analyst",
+      "eng_lead"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.95,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.97,
+    "ocr_mean_word_conf": 0.99
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 525167695640145543,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        },
+        {
+          "$ref": "#/texts/8"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "STATEMENT OF WORK \u2014 APAC REGIONAL EXPANSION (SOW-APAC-2025) Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15 Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)",
+        "text": "STATEMENT OF WORK \u2014 APAC REGIONAL EXPANSION (SOW-APAC-2025) Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15 Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Regional Deployment Scope",
+        "text": "1. Regional Deployment Scope",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Vendor shall provision redundant Kubernetes clusters in Singapore and Tokyo regions for APAC financial reporting workloads.",
+        "text": "Vendor shall provision redundant Kubernetes clusters in Singapore and Tokyo regions for APAC financial reporting workloads."
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Regional Termination Clause",
+        "text": "2. Regional Termination Clause",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Notwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.",
+        "text": "Notwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles."
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "3. Regional Liability Sub-Cap",
+        "text": "3. Regional Liability Sub-Cap",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "For incidents isolated to the APAC region, Vendor's regional liability sub-cap is set at one hundred thousand US dollars ($100,000), unless superseded by a mutually signed global addendum.",
+        "text": "For incidents isolated to the APAC region, Vendor's regional liability sub-cap is set at one hundred thousand US dollars ($100,000), unless superseded by a mutually signed global addendum."
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "4. Order of Precedence",
+        "text": "4. Order of Precedence",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/8",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "In the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.",
+        "text": "In the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

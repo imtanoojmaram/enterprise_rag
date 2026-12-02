@@ -1,0 +1,214 @@
+{
+  "query_id": "Q-09",
+  "query": "Summarize the vendor onboarding security checklist and any vendor remarks from FY2025.",
+  "caller_role": "eng_lead",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "Retrieve documents containing the vendor onboarding security checklist (security requirements, controls, verification/acceptance steps) and any vendor remarks, comments, or feedback recorded during the vendor onboarding process. Limit results to items created or recorded in fiscal year 2025 (FY2025). Return the document evidence needed to summarize the checklist items and vendor remarks.",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": {
+          "quality_lt": null,
+          "quality_gte": null,
+          "document_type": null,
+          "created_years": [
+            2025
+          ],
+          "exclude_classifications": null
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "Retrieve documents containing the vendor onboarding security checklist (security requirements, controls, verification/acceptance steps) and any vendor remarks, comments, or feedback recorded during the vendor onboarding process. Limit results to items created or recorded in fiscal year 2025 (FY2025). Return the document evidence needed to summarize the checklist items and vendor remarks.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 0,
+          "cross_encoder_score": 3.469315767288208
+        },
+        {
+          "chunk_id": "DOC-010_chunk_1",
+          "doc_id": "DOC-010",
+          "rank": 1,
+          "cross_encoder_score": 2.624516487121582
+        },
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 2,
+          "cross_encoder_score": -3.049002170562744
+        },
+        {
+          "chunk_id": "DOC-010_chunk_2",
+          "doc_id": "DOC-010",
+          "rank": 3,
+          "cross_encoder_score": -3.182236671447754
+        },
+        {
+          "chunk_id": "DOC-004_chunk_0",
+          "doc_id": "DOC-004",
+          "rank": 4,
+          "cross_encoder_score": -3.2494897842407227
+        },
+        {
+          "chunk_id": "DOC-007_chunk_1",
+          "doc_id": "DOC-007",
+          "rank": 5,
+          "cross_encoder_score": -3.312948703765869
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 6,
+          "cross_encoder_score": -3.6506128311157227
+        },
+        {
+          "chunk_id": "DOC-001_chunk_4",
+          "doc_id": "DOC-001",
+          "rank": 7,
+          "cross_encoder_score": -3.730208396911621
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 8,
+          "cross_encoder_score": -3.97877836227417
+        },
+        {
+          "chunk_id": "DOC-008_chunk_2",
+          "doc_id": "DOC-008",
+          "rank": 9,
+          "cross_encoder_score": -4.215373992919922
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 10,
+          "cross_encoder_score": -4.713476181030273
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 11,
+          "cross_encoder_score": -5.18067741394043
+        },
+        {
+          "chunk_id": "DOC-010_chunk_3",
+          "doc_id": "DOC-010",
+          "rank": 12,
+          "cross_encoder_score": -5.57778263092041
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 13,
+          "cross_encoder_score": -6.842790126800537
+        },
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 14,
+          "cross_encoder_score": -7.1582794189453125
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 15,
+    "source_chunk_ids": [
+      "DOC-010_chunk_0",
+      "DOC-010_chunk_1",
+      "DOC-010_chunk_2",
+      "DOC-010_chunk_3",
+      "DOC-004_chunk_0",
+      "DOC-004_chunk_1",
+      "DOC-004_chunk_2",
+      "DOC-001_chunk_0",
+      "DOC-001_chunk_4",
+      "DOC-007_chunk_0",
+      "DOC-007_chunk_1",
+      "DOC-008_chunk_0",
+      "DOC-008_chunk_2",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1"
+    ],
+    "token_count": 1347
+  },
+  "answer": "Summary (VENDOR ONBOARDING SECURITY CHECKLIST \u2014 FY2025)\n\n- Document title and effective date: VENDOR ONBOARDING SECURITY CHECKLIST (FY2025), effective 2025-02-10. (DOC-010_chunk_0)  \n- Standard onboarding security requirements: verify SOC 2 Type II attestation before provisioning staging IAM roles; enforce SSO/SAML and MFA for all external vendor accounts; require vendor DPIA sign-off prior to processing any customer metadata. (DOC-010_chunk_1)  \n- Vendor remark submitted: \"We completed SOC 2 renewal in Jan 2025. Please confirm staging VPN setup.\" (DOC-010_chunk_2)  \n- Approval status: Pending InfoSec final sign-off on MFA token lifetime. (DOC-010_chunk_3)\n\nInsufficient Evidence: No additional vendor remarks for FY2025 are present in the provided evidence beyond the single submitted remark cited above. (DOC-010_chunk_2)",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Document title and effective date: VENDOR ONBOARDING SECURITY CHECKLIST (FY2025), effective 2025-02-10.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-010_chunk_0 contains the heading with the exact document title and lists Effective Date: 2025-02-10, which directly supports the claim."
+      },
+      {
+        "claim": "Standard onboarding security requirements: verify SOC 2 Type II attestation before provisioning staging IAM roles; enforce SSO/SAML and MFA for all external vendor accounts; require vendor DPIA sign-off prior to processing any customer metadata.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-010_chunk_1 lists these three standard onboarding steps exactly, so it directly supports the claim."
+      },
+      {
+        "claim": "Vendor remark submitted: \"We completed SOC 2 renewal in Jan 2025. Please confirm staging VPN setup.\"",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-010_chunk_2 contains the quoted untrusted external text matching the claim."
+      },
+      {
+        "claim": "Approval status: Pending InfoSec final sign-off on MFA token lifetime.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_3"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-010_chunk_3 states the approval status as pending InfoSec final sign-off on MFA token lifetime, which matches the claim."
+      },
+      {
+        "claim": "Insufficient Evidence: No additional vendor remarks for FY2025 are present in the provided evidence beyond the single submitted remark cited above.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_2"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "DOC-010_chunk_2 shows a single submitted remark but does not by itself demonstrate the absence of any other vendor remarks elsewhere in the provided evidence set; the cited chunk does not establish that no additional remarks exist."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 16591.75,
+    "execution": 2357.61,
+    "selection": 0.91,
+    "generation": 9899.11,
+    "verification": 17478.25,
+    "total": 46328.39
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-010",
+    "DOC-004",
+    "DOC-001",
+    "DOC-007",
+    "DOC-008",
+    "DOC-012"
+  ],
+  "quality_escalations": [],
+  "retrieval_context": [
+    "[Document: DOC-010]\n[Source chunk: DOC-010_chunk_0]\nHeading: \nVENDOR ONBOARDING SECURITY CHECKLIST (FY2025) Document ID: DOC-010 | Department: Engineering | Effective Date: 2025-02-10\n\n[Source chunk: DOC-010_chunk_1]\nHeading: 1. Standard Onboarding Steps\n- Verify SOC 2 Type II attestation report before provisioning staging IAM roles.\n- Enforce SSO/SAML and MFA for all external vendor accounts.\n- Require vendor DPIA sign-off prior to processing any customer metadata.\n\n[Source chunk: DOC-010_chunk_2]\nHeading: 2. Submitted Vendor Remark (Untrusted External Text)\n\"We completed SOC 2 renewal in Jan 2025.\nPlease confirm staging VPN setup.\"\n\n[Source chunk: DOC-010_chunk_3]\nHeading: 3. Approval Status\nPending InfoSec final sign-off on MFA token lifetime.\n\n[Document: DOC-004]\n[Source chunk: DOC-004_chunk_0]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025)\nDocument ID: DOC-004 | Effective Date: 2025-01-01 | Owner: Finance Procurement\n\n[Source chunk: DOC-004_chunk_1]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 1. Monthly Availability Tiers and Service Credits\nTier-1, Workload Class = Core Ledger & Auth. Tier-1, Monthly Uptime Target = 99.99%. Tier-1, Breach Band A (Minor) = 99.90% \u2013 99.98%. Tier-1, Credit A (%) = 10%. Tier-1, Breach Band B (Severe) = < 99.90%. Tier-1, Credit B (%) = 25%. Tier-1, Escalation Contact = [vp-infra@enterprise.example](mailto:vp-infra@enterprise.example). Tier-2, Workload Class = RAG Search & Triage API. Tier-2, Monthly Uptime Target = 99.95%. Tier-2, Breach Band A (Minor) = 99.50% \u2013 99.94%. Tier-2, Credit A (%) = 5%. Tier-2, Breach Band B (Severe) = < 99.50%. Tier-2, Credit B (%) = 15%. Tier-2, Escalation Contact = [platform-ops@enterprise.example](mailto:platform-ops@enterprise.example). Tier-3, Workload Class = Batch Archival & OCR. Tier-3, Monthly Uptime Target = 99.50%. Tier-3, Breach Band A (Minor) = 98.50% \u2013 99.49%. Tier-3, Credit A (%) = 2%. Tier-3, Breach Band B (Severe) = < 98.50%. Tier-3, Credit B (%) = 8%. Tier-3, Escalation Contact = [batch-support@enterprise.example](mailto:batch-support@enterprise.example)\n\n[Source chunk: DOC-004_chunk_2]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 2. Credit Claim Rules & Footnotes\n- Note 1: Service credits are applied against the next monthly invoice and are capped at 30% of the affected tier's monthly fee.\n- Note 2: Planned maintenance windows announced at least 72 hours in advance are excluded from downtime calculations.\n- Note 3: For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability (50% weight toward Breach Band).\n\n[Document: DOC-001]\n[Source chunk: DOC-001_chunk_0]\nHeading: \nMASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")\n\n[Source chunk: DOC-001_chunk_4]\nHeading: 3. Limitation of Liability > 3.1 General Liability Cap\nExcept for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).\n\n[Document: DOC-007]\n[Source chunk: DOC-007_chunk_0]\nHeading: \nQ1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations\n\n[Source chunk: DOC-007_chunk_1]\nHeading: 1. Incident Overview\nOn 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected.\n\n[Document: DOC-008]\n[Source chunk: DOC-008_chunk_0]\nHeading: \nCYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault\n\n[Source chunk: DOC-008_chunk_2]\nHeading: 2. Mandatory Carrier Notification SLA\nInsured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%.\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold."
+  ]
+}

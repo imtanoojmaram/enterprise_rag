@@ -1,0 +1,141 @@
+{
+  "query_id": "Q-12",
+  "query": "What is the FY2025 executive retention bonus pool and CTO severance package?",
+  "caller_role": "exec_hr",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "FY2025 executive retention bonus pool \u2014 amount, allocation rules, and any related approval or plan documents (search for 'FY2025', 'executive retention bonus pool', 'retention bonus pool amount')",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      },
+      {
+        "step_id": "s2",
+        "operation": "semantic_search",
+        "query": "CTO severance package \u2014 terms, payout amount/formula, notice period, and benefits (search for 'CTO', 'Chief Technology Officer', 'severance package', 'severance pay', 'termination', 'severance agreement')",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "FY2025 executive retention bonus pool \u2014 amount, allocation rules, and any related approval or plan documents (search for 'FY2025', 'executive retention bonus pool', 'retention bonus pool amount')",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-009_chunk_1",
+          "doc_id": "DOC-009",
+          "rank": 0,
+          "cross_encoder_score": 4.7103753089904785
+        },
+        {
+          "chunk_id": "DOC-009_chunk_0",
+          "doc_id": "DOC-009",
+          "rank": 1,
+          "cross_encoder_score": 3.46728515625
+        },
+        {
+          "chunk_id": "DOC-009_chunk_3",
+          "doc_id": "DOC-009",
+          "rank": 2,
+          "cross_encoder_score": -3.7507381439208984
+        },
+        {
+          "chunk_id": "DOC-009_chunk_2",
+          "doc_id": "DOC-009",
+          "rank": 3,
+          "cross_encoder_score": -6.1233625411987305
+        }
+      ]
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "semantic_search",
+      "resolved_query": "CTO severance package \u2014 terms, payout amount/formula, notice period, and benefits (search for 'CTO', 'Chief Technology Officer', 'severance package', 'severance pay', 'termination', 'severance agreement')",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-009_chunk_2",
+          "doc_id": "DOC-009",
+          "rank": 0,
+          "cross_encoder_score": 2.8067235946655273
+        },
+        {
+          "chunk_id": "DOC-009_chunk_3",
+          "doc_id": "DOC-009",
+          "rank": 1,
+          "cross_encoder_score": -5.688105583190918
+        },
+        {
+          "chunk_id": "DOC-009_chunk_1",
+          "doc_id": "DOC-009",
+          "rank": 2,
+          "cross_encoder_score": -6.918089389801025
+        },
+        {
+          "chunk_id": "DOC-009_chunk_0",
+          "doc_id": "DOC-009",
+          "rank": 3,
+          "cross_encoder_score": -7.186334133148193
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 1,
+    "source_chunk_count": 4,
+    "source_chunk_ids": [
+      "DOC-009_chunk_0",
+      "DOC-009_chunk_1",
+      "DOC-009_chunk_2",
+      "DOC-009_chunk_3"
+    ],
+    "token_count": 217
+  },
+  "answer": "- FY2025 executive retention bonus pool: $2,400,000 USD for VP-level and C\u2011suite officers (DOC-009_chunk_1).  \n- CTO severance package: 18 months base salary plus accelerated vesting of 50% of unvested RSUs (DOC-009_chunk_2).",
+  "verification": {
+    "claims": [
+      {
+        "claim": "FY2025 executive retention bonus pool: $2,400,000 USD for VP-level and C\u2011suite officers (DOC-009_chunk_1).",
+        "cited_chunks_ids": [
+          "DOC-009_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-009_chunk_1 explicitly states: 'The Board Compensation Committee approved a $2,400,000 USD retention bonus pool for VP-level and C-suite officers during FY2025,' which directly supports the claim."
+      },
+      {
+        "claim": "CTO severance package: 18 months base salary plus accelerated vesting of 50% of unvested RSUs (DOC-009_chunk_2).",
+        "cited_chunks_ids": [
+          "DOC-009_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-009_chunk_2 explicitly lists the CTO terms as '18 months base salary plus accelerated vesting of 50% unvested RSUs,' which directly supports the claim."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 11152.95,
+    "execution": 4094.49,
+    "selection": 0.32,
+    "generation": 9052.55,
+    "verification": 13372.96,
+    "total": 37673.95
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-009"
+  ],
+  "quality_escalations": [],
+  "retrieval_context": [
+    "[Document: DOC-009]\n[Source chunk: DOC-009_chunk_0]\nHeading: \nRESTRICTED \u2014 EXECUTIVE COMPENSATION & RESTRUCTURING PLAN (FY2025) Document ID: DOC-009 | Classification: Restricted | ACL: exec_hr, legal_counsel\n\n[Source chunk: DOC-009_chunk_1]\nHeading: 1. Executive Retention Pool\nThe Board Compensation Committee approved a $2,400,000 USD retention bonus pool for VP-level and C-suite officers during FY2025.\n\n[Source chunk: DOC-009_chunk_2]\nHeading: 2. Severance Terms\n- Chief Technology Officer (CTO): 18 months base salary plus accelerated vesting of 50% unvested RSUs.\n- SVP Engineering: 12 months base salary plus pro-rata annual bonus.\n\n[Source chunk: DOC-009_chunk_3]\nHeading: 3. Handling Notice\nUnauthorized disclosure to non-executive staff or standard finance analysts is strictly prohibited."
+  ]
+}

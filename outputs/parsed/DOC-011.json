@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "doc_id": "DOC-011",
+    "file_name": "DOC-011_Q4_Audit_Summary_2023.txt",
+    "repository": "finance-shared-drive",
+    "folder_path": "/Finance/2023",
+    "document_type": "Financial",
+    "department": "Finance",
+    "created_at": "2023-12-20T17:00:00Z",
+    "modified_at": "2023-12-20T17:00:00Z",
+    "effective_date": "2023-12-20",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "finance_analyst",
+      "legal_counsel"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.58,
+    "detected_issues": [
+      "faded",
+      "noisy"
+    ],
+    "recommended_action": "enhance",
+    "triage_confidence": 0.88,
+    "ocr_mean_word_conf": 0.78
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 6867208353990933852,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Q4 2023 FINANCIAL AUDIT RECONCILIATION SUMMARY Document ID: DOC-011 | Date: 2023-12-20 | Department: Finance",
+        "text": "Q4 2023 FINANCIAL AUDIT RECONCILIATION SUMMARY Document ID: DOC-011 | Date: 2023-12-20 | Department: Finance"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Summary of Findings",
+        "text": "1. Summary of Findings",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "External auditors reviewed 412 vendor disbursement records for Q4 2023. Three (3) minor invoice reconciliation variances totaling $4,250 USD were identified and resolved prior to year-end close.",
+        "text": "External auditors reviewed 412 vendor disbursement records for Q4 2023. Three (3) minor invoice reconciliation variances totaling $4,250 USD were identified and resolved prior to year-end close."
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Scan & Archival Quality Note",
+        "text": "2. Scan & Archival Quality Note",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Original signed appendix pages exhibited moderate fading and background noise during batch digitization.",
+        "text": "Original signed appendix pages exhibited moderate fading and background noise during batch digitization."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

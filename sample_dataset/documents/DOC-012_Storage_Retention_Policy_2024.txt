@@ -1,0 +1,9 @@
+ENTERPRISE STORAGE & RECORD RETENTION POLICY (2024)
+Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering
+
+1. Mandatory Retention Periods
+- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.
+- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.
+- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.
+- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.
+

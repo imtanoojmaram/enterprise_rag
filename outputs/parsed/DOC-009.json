@@ -1,0 +1,200 @@
+{
+  "metadata": {
+    "doc_id": "DOC-009",
+    "file_name": "DOC-009_Exec_Compensation_Restructuring_2025.txt",
+    "repository": "hr-restricted-vault",
+    "folder_path": "/HR/Confidential",
+    "document_type": "Financial",
+    "department": "HR",
+    "created_at": "2025-02-05T11:00:00Z",
+    "modified_at": "2025-02-05T11:00:00Z",
+    "effective_date": "2025-02-05",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "exec_hr",
+      "legal_counsel"
+    ],
+    "classification": "Restricted",
+    "quality_score": 0.98,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.99,
+    "ocr_mean_word_conf": 1.0
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 10216461222662162940,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/texts/6"
+        },
+        {
+          "$ref": "#/texts/7"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/4"
+          },
+          {
+            "$ref": "#/texts/5"
+          }
+        ],
+        "content_layer": "body",
+        "name": "list",
+        "label": "list"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "RESTRICTED \u2014 EXECUTIVE COMPENSATION & RESTRUCTURING PLAN (FY2025) Document ID: DOC-009 | Classification: Restricted | ACL: exec_hr, legal_counsel",
+        "text": "RESTRICTED \u2014 EXECUTIVE COMPENSATION & RESTRUCTURING PLAN (FY2025) Document ID: DOC-009 | Classification: Restricted | ACL: exec_hr, legal_counsel"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Executive Retention Pool",
+        "text": "1. Executive Retention Pool",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "The Board Compensation Committee approved a $2,400,000 USD retention bonus pool for VP-level and C-suite officers during FY2025.",
+        "text": "The Board Compensation Committee approved a $2,400,000 USD retention bonus pool for VP-level and C-suite officers during FY2025."
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Severance Terms",
+        "text": "2. Severance Terms",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Chief Technology Officer (CTO): 18 months base salary plus accelerated vesting of 50% unvested RSUs.",
+        "text": "Chief Technology Officer (CTO): 18 months base salary plus accelerated vesting of 50% unvested RSUs.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "SVP Engineering: 12 months base salary plus pro-rata annual bonus.",
+        "text": "SVP Engineering: 12 months base salary plus pro-rata annual bonus.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "3. Handling Notice",
+        "text": "3. Handling Notice",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Unauthorized disclosure to non-executive staff or standard finance analysts is strictly prohibited.",
+        "text": "Unauthorized disclosure to non-executive staff or standard finance analysts is strictly prohibited."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "doc_id": "DOC-012",
+    "file_name": "DOC-012_Storage_Retention_Policy_2024.txt",
+    "repository": "eng-workspace",
+    "folder_path": "/Engineering/Architecture",
+    "document_type": "Other",
+    "department": "Engineering",
+    "created_at": "2024-03-01T09:30:00Z",
+    "modified_at": "2024-03-01T09:30:00Z",
+    "effective_date": "2024-03-01",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "eng_lead",
+      "finance_analyst",
+      "legal_counsel",
+      "risk_officer"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.97,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.98,
+    "ocr_mean_word_conf": 1.0
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 1365027885039106471,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/groups/0"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/2"
+          },
+          {
+            "$ref": "#/texts/3"
+          },
+          {
+            "$ref": "#/texts/4"
+          },
+          {
+            "$ref": "#/texts/5"
+          }
+        ],
+        "content_layer": "body",
+        "name": "list",
+        "label": "list"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "ENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering",
+        "text": "ENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Mandatory Retention Periods",
+        "text": "1. Mandatory Retention Periods",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.",
+        "text": "Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.",
+        "text": "Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Insurance Policies & Endorsements: Retain for 10 years after policy expiration.",
+        "text": "Insurance Policies & Endorsements: Retain for 10 years after policy expiration.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.",
+        "text": "Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.",
+        "enumerated": false,
+        "marker": ""
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

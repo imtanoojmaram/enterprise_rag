@@ -1,0 +1,54 @@
+{
+  "query_id": "Q-06",
+  "query": "List all Financial documents created in 2023 or 2025 with quality_score >= 0.90, excluding Restricted documents.",
+  "caller_role": "legal_counsel",
+  "plan": {
+    "intent": "analytics",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "metadata_aggregate",
+        "query": "List all Financial documents created in 2023 or 2025 with quality_score >= 0.90, excluding Restricted documents.",
+        "depends_on": [],
+        "aggregation_op": "list_documents",
+        "filters": {
+          "quality_lt": null,
+          "quality_gte": 0.9,
+          "document_type": "Financial",
+          "created_years": [
+            2023,
+            2025
+          ],
+          "exclude_classifications": [
+            "Restricted"
+          ]
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "metadata_aggregate",
+      "filters": {
+        "quality_gte": 0.9,
+        "document_type": "Financial",
+        "created_years": [
+          2023,
+          2025
+        ],
+        "exclude_classifications": [
+          "Restricted"
+        ]
+      }
+    }
+  ],
+  "context": null,
+  "answer": null,
+  "verification": null,
+  "latency_ms": {
+    "planning": 7687.34,
+    "execution": 0.36,
+    "total": 7687.79
+  }
+}

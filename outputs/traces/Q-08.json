@@ -1,0 +1,41 @@
+{
+  "query_id": "Q-08",
+  "query": "Count all Financial documents in the repository by folder path.",
+  "caller_role": "eng_lead",
+  "plan": {
+    "intent": "analytics",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "metadata_aggregate",
+        "query": "Count all Financial documents in the repository by folder path.",
+        "depends_on": [],
+        "aggregation_op": "count_by_folder",
+        "filters": {
+          "quality_lt": null,
+          "quality_gte": null,
+          "document_type": "Financial",
+          "created_years": null,
+          "exclude_classifications": null
+        }
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "metadata_aggregate",
+      "filters": {
+        "document_type": "Financial"
+      }
+    }
+  ],
+  "context": null,
+  "answer": null,
+  "verification": null,
+  "latency_ms": {
+    "planning": 11211.6,
+    "execution": 0.37,
+    "total": 11212.05
+  }
+}

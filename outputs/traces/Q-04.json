@@ -1,0 +1,190 @@
+{
+  "query_id": "Q-04",
+  "query": "What are the property limit and deductible on Policy POL-7719, and can this extraction be trusted without verification?",
+  "caller_role": "risk_officer",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "Find documents for insurance policy 'POL-7719' and retrieve explicit evidence stating (a) the property limit (amount and currency) and (b) the property deductible (amount and currency). Return the document identifier or policy reference, exact quoted snippet(s) that show the limit and deductible, and any available document metadata (document type, classification) for context.",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "Find documents for insurance policy 'POL-7719' and retrieve explicit evidence stating (a) the property limit (amount and currency) and (b) the property deductible (amount and currency). Return the document identifier or policy reference, exact quoted snippet(s) that show the limit and deductible, and any available document metadata (document type, classification) for context.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 0,
+          "cross_encoder_score": 2.306549072265625
+        },
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 1,
+          "cross_encoder_score": -5.806760311126709
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 2,
+          "cross_encoder_score": -6.135500907897949
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 3,
+          "cross_encoder_score": -6.564863681793213
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 4,
+          "cross_encoder_score": -6.705292701721191
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 5,
+          "cross_encoder_score": -6.833406448364258
+        },
+        {
+          "chunk_id": "DOC-008_chunk_2",
+          "doc_id": "DOC-008",
+          "rank": 6,
+          "cross_encoder_score": -7.212259292602539
+        },
+        {
+          "chunk_id": "DOC-007_chunk_1",
+          "doc_id": "DOC-007",
+          "rank": 7,
+          "cross_encoder_score": -7.608436584472656
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 8,
+          "cross_encoder_score": -7.857752799987793
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 4,
+    "source_chunk_count": 9,
+    "source_chunk_ids": [
+      "DOC-007_chunk_0",
+      "DOC-007_chunk_1",
+      "DOC-007_chunk_2",
+      "DOC-008_chunk_0",
+      "DOC-008_chunk_1",
+      "DOC-008_chunk_2",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1",
+      "DOC-005_chunk_0"
+    ],
+    "token_count": 781
+  },
+  "answer": "- Property limit (Fire & Flood, per occurrence): appears as $250,000 USD on the OCRed certificate for Policy POL-7719. [DOC-005_chunk_0]\n\n- Deductible: appears as $10,000 USD on the same OCRed certificate. [DOC-005_chunk_0]\n\nCan this extraction be trusted without verification?\n- No. The source is an OCR extraction flagged as \"LOW QUALITY SCAN\" with skew/fade and contains typographic/OCR artifacts (e.g., \"25O,OOO\", \"1O,OOO\") and a visible stamp reading \"PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL,\" indicating the scanned extraction should be verified against the original certificate or insurer records before relying on these amounts. [DOC-005_chunk_0]\n\nRecommendation (based on that stamp): confirm the limit and deductible against the original policy/certificate or with underwriting/carrier records. [DOC-005_chunk_0]",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Property limit (Fire & Flood, per occurrence): appears as $250,000 USD on the OCRed certificate for Policy POL-7719.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 shows 'Fire & Flood Property Limit: $25O,OOO USD (per occurrence)'. Despite OCR character artifacts, the chunk explicitly presents that amount on the OCRed certificate for POL-7719, supporting the claim that it appears as $250,000 USD."
+      },
+      {
+        "claim": "Deductible: appears as $10,000 USD on the same OCRed certificate.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 contains 'Deductib1e Amount: $1O,OOO USD', which is an OCR-affected rendering of $10,000 USD. The chunk therefore supports the claim that the deductible appears as $10,000 on the OCRed certificate."
+      },
+      {
+        "claim": "The source is an OCR extraction flagged as 'LOW QUALITY SCAN' with skewed / faded / stamped.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 begins with '[OCR EXTRACTION - LOW QUALITY SCAN WARNING: SKEWED / FADED / STAMPED]', directly supporting this claim."
+      },
+      {
+        "claim": "The OCRed text contains typographic/OCR artifacts (e.g., '25O,OOO', '1O,OOO').",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 includes the strings '25O,OOO' and '1O,OOO' in the coverage summary, which are OCR artifacts and directly support this claim."
+      },
+      {
+        "claim": "A visible stamp reads 'PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL'.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 contains '[STAMP: PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL]', which directly matches the claimed stamp text."
+      },
+      {
+        "claim": "The scanned extraction should be verified against the original certificate before relying on these amounts.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-005_chunk_0 includes both a low-quality OCR warning and the stamp 'VERIFY ORIGINAL', which together support the recommendation to verify the scanned extraction against the original certificate before relying on the amounts."
+      },
+      {
+        "claim": "Confirm the limit and deductible against underwriting/carrier records.",
+        "cited_chunks_ids": [
+          "DOC-005_chunk_0"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "DOC-005_chunk_0 contains a stamp instructing to 'VERIFY ORIGINAL' and shows OCR issues, but it does not mention or explicitly recommend confirming details with underwriting or carrier records. The chunk does not provide direct evidence for this specific recommendation."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 21046.92,
+    "execution": 2207.99,
+    "selection": 0.67,
+    "generation": 15446.85,
+    "verification": 43790.71,
+    "total": 82493.96
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-007",
+    "DOC-008",
+    "DOC-012",
+    "DOC-005"
+  ],
+  "quality_escalations": [
+    {
+      "doc_id": "DOC-005",
+      "quality_score": 0.41,
+      "ocr_confidence": 0.64,
+      "detected_issues": [
+        "skewed",
+        "faded",
+        "stamped"
+      ],
+      "action": "high_dpi_reocr"
+    }
+  ],
+  "retrieval_context": [
+    "[Document: DOC-007]\n[Source chunk: DOC-007_chunk_0]\nHeading: \nQ1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations\n\n[Source chunk: DOC-007_chunk_1]\nHeading: 1. Incident Overview\nOn 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected.\n\n[Source chunk: DOC-007_chunk_2]\nHeading: 2. Financial & Insurance Claim Mapping\nEstimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines.\n\n[Document: DOC-008]\n[Source chunk: DOC-008_chunk_0]\nHeading: \nCYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault\n\n[Source chunk: DOC-008_chunk_1]\nHeading: 1. Covered Cyber Perils & Sub-Limits\n- Ransomware & Extortion Sub-Limit: $500,000 USD per incident\n- Forensic Investigation & Legal Response Cap: $250,000 USD\n- Business Interruption Waiting Period: 12 hours\n\n[Source chunk: DOC-008_chunk_2]\nHeading: 2. Mandatory Carrier Notification SLA\nInsured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%.\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.\n\n[Document: DOC-005]\n[Source chunk: DOC-005_chunk_0]\nHeading: \n[OCR EXTRACTION - LOW QUALITY SCAN WARNING: SKEWED / FADED / STAMPED] COMMERCIAL PROPERTY & TRANSIT INSURANCE CERTIFICATE Document ID: DOC-005 | Policy Number: POL-7719 | Issue Date: 2022-04-12\nInsured Entity: Enterprise Corp \u2014 Warehouse Operations [STAMP: PROVISIONAL UNDERWRITING REVIEW - VERIFY ORIGINAL]\nCoverage Summary:\n- Fire & Flood Property Limit: $25O,OOO USD (per occurrence)\n- Deductib1e Amount: $1O,OOO USD\n- Transit Cargo Sub-limit: $75,000 USD [faded margin]\n- Policy Expiration: 2023-04-11\nClaims Notice Requirement: All property loss claims must be filed within 14 calendar days of incident discovery with photographic evidence."
+  ]
+}

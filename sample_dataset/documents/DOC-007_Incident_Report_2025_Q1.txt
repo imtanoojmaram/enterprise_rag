@@ -1,0 +1,11 @@
+Q1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY
+Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations
+
+1. Incident Overview
+On 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected.
+
+2. Financial & Insurance Claim Mapping
+Estimated forensic containment and recovery cost: $185,000 USD.
+Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842.
+Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines.
+

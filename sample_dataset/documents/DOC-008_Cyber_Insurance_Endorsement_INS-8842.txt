@@ -1,0 +1,12 @@
+CYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE
+Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01
+Repository: compliance-vault
+
+1. Covered Cyber Perils & Sub-Limits
+- Ransomware & Extortion Sub-Limit: $500,000 USD per incident
+- Forensic Investigation & Legal Response Cap: $250,000 USD
+- Business Interruption Waiting Period: 12 hours
+
+2. Mandatory Carrier Notification SLA
+Insured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%.
+

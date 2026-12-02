@@ -1,0 +1,315 @@
+{
+  "query_id": "Q-03",
+  "query": "For the Q1 2025 staging VPN compromise incident, what is the maximum ransomware insurance sub-limit and the mandatory carrier notification SLA under the referenced policy?",
+  "caller_role": "finance_analyst",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "Locate the incident report titled or describing the 'Q1 2025 staging VPN compromise' and retrieve evidence including any referenced policy identifier or policy reference (policy_ref).",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      },
+      {
+        "step_id": "s2",
+        "operation": "semantic_search",
+        "query": "Retrieve the insurance / cybersecurity policy document referenced by {{s1.policy_ref}} and extract the maximum ransomware insurance sub-limit and the mandatory carrier notification SLA specified in that policy.",
+        "depends_on": [
+          "s1"
+        ],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "Locate the incident report titled or describing the 'Q1 2025 staging VPN compromise' and retrieve evidence including any referenced policy identifier or policy reference (policy_ref).",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-007_chunk_1",
+          "doc_id": "DOC-007",
+          "rank": 0,
+          "cross_encoder_score": 3.120265007019043
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 1,
+          "cross_encoder_score": 0.5932677984237671
+        },
+        {
+          "chunk_id": "DOC-010_chunk_2",
+          "doc_id": "DOC-010",
+          "rank": 2,
+          "cross_encoder_score": -2.4653425216674805
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 3,
+          "cross_encoder_score": -3.767396926879883
+        },
+        {
+          "chunk_id": "DOC-011_chunk_1",
+          "doc_id": "DOC-011",
+          "rank": 4,
+          "cross_encoder_score": -4.445880889892578
+        },
+        {
+          "chunk_id": "DOC-011_chunk_0",
+          "doc_id": "DOC-011",
+          "rank": 5,
+          "cross_encoder_score": -4.788491725921631
+        },
+        {
+          "chunk_id": "DOC-003_chunk_0",
+          "doc_id": "DOC-003",
+          "rank": 6,
+          "cross_encoder_score": -7.373365879058838
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 7,
+          "cross_encoder_score": -7.425843238830566
+        },
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 8,
+          "cross_encoder_score": -7.945155143737793
+        },
+        {
+          "chunk_id": "DOC-010_chunk_1",
+          "doc_id": "DOC-010",
+          "rank": 9,
+          "cross_encoder_score": -7.998235702514648
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 10,
+          "cross_encoder_score": -8.025724411010742
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 11,
+          "cross_encoder_score": -9.918377876281738
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 12,
+          "cross_encoder_score": -10.08740520477295
+        },
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 13,
+          "cross_encoder_score": -10.353897094726562
+        },
+        {
+          "chunk_id": "DOC-002_chunk_3",
+          "doc_id": "DOC-002",
+          "rank": 14,
+          "cross_encoder_score": -10.394028663635254
+        }
+      ]
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "semantic_search",
+      "resolved_query": "Retrieve the insurance / cybersecurity policy document referenced by INS-8842 and extract the maximum ransomware insurance sub-limit and the mandatory carrier notification SLA specified in that policy.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 0,
+          "cross_encoder_score": 2.306558847427368
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 1,
+          "cross_encoder_score": 1.225179672241211
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 2,
+          "cross_encoder_score": -3.296876907348633
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 3,
+          "cross_encoder_score": -5.192155838012695
+        },
+        {
+          "chunk_id": "DOC-008_chunk_2",
+          "doc_id": "DOC-008",
+          "rank": 4,
+          "cross_encoder_score": -5.557582855224609
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 5,
+          "cross_encoder_score": -8.228014945983887
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 6,
+          "cross_encoder_score": -8.58003044128418
+        },
+        {
+          "chunk_id": "DOC-011_chunk_0",
+          "doc_id": "DOC-011",
+          "rank": 7,
+          "cross_encoder_score": -9.064026832580566
+        },
+        {
+          "chunk_id": "DOC-002_chunk_2",
+          "doc_id": "DOC-002",
+          "rank": 8,
+          "cross_encoder_score": -9.12333869934082
+        },
+        {
+          "chunk_id": "DOC-004_chunk_0",
+          "doc_id": "DOC-004",
+          "rank": 9,
+          "cross_encoder_score": -9.140535354614258
+        },
+        {
+          "chunk_id": "DOC-003_chunk_3",
+          "doc_id": "DOC-003",
+          "rank": 10,
+          "cross_encoder_score": -9.185582160949707
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 11,
+          "cross_encoder_score": -9.761577606201172
+        },
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 12,
+          "cross_encoder_score": -10.22529125213623
+        },
+        {
+          "chunk_id": "DOC-001_chunk_1",
+          "doc_id": "DOC-001",
+          "rank": 13,
+          "cross_encoder_score": -10.400388717651367
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 14,
+          "cross_encoder_score": -10.446794509887695
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 16,
+    "source_chunk_ids": [
+      "DOC-007_chunk_0",
+      "DOC-007_chunk_1",
+      "DOC-007_chunk_2",
+      "DOC-008_chunk_0",
+      "DOC-008_chunk_1",
+      "DOC-008_chunk_2",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1",
+      "DOC-011_chunk_0",
+      "DOC-011_chunk_1",
+      "DOC-010_chunk_0",
+      "DOC-010_chunk_1",
+      "DOC-010_chunk_2",
+      "DOC-004_chunk_0",
+      "DOC-004_chunk_1",
+      "DOC-004_chunk_2"
+    ],
+    "token_count": 1464
+  },
+  "answer": "- Referenced policy: Cyber Endorsement Policy_Ref: INS-8842 (DOC-007_chunk_2).  \n- Ransomware & extortion sub-limit: $500,000 USD per incident (DOC-008_chunk_1).  \n- Mandatory carrier notification SLA: notify the carrier\u2019s 24/7 Incident Response Desk within 24 hours of discovery; failure to notify within 24 hours may reduce coverage eligibility by 20% (DOC-008_chunk_2).",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Referenced policy: Cyber Endorsement Policy_Ref: INS-8842 (DOC-007_chunk_2).",
+        "cited_chunks_ids": [
+          "DOC-007_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-007_chunk_2 explicitly states Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842 and refers to the Compliance Vault Cyber Insurance Endorsement (INS-8842)."
+      },
+      {
+        "claim": "Ransomware & extortion sub-limit: $500,000 USD per incident (DOC-008_chunk_1).",
+        "cited_chunks_ids": [
+          "DOC-008_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-008_chunk_1 explicitly lists 'Ransomware & Extortion Sub-Limit: $500,000 USD per incident.'"
+      },
+      {
+        "claim": "Mandatory carrier notification SLA: notify the carrier\u2019s 24/7 Incident Response Desk within 24 hours of discovery; failure to notify within 24 hours may reduce coverage eligibility by 20% (DOC-008_chunk_2).",
+        "cited_chunks_ids": [
+          "DOC-008_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-008_chunk_2 explicitly states insured must notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering a confirmed security breach or unauthorized encryption event and that failure to notify within 24 hours may reduce coverage eligibility by 20%."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 9901.07,
+    "execution": 4447.81,
+    "selection": 1.2,
+    "generation": 10279.83,
+    "verification": 21142.34,
+    "total": 45772.96
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-007",
+    "DOC-008",
+    "DOC-012",
+    "DOC-011",
+    "DOC-010",
+    "DOC-004",
+    "DOC-005",
+    "DOC-003",
+    "DOC-002",
+    "DOC-001"
+  ],
+  "quality_escalations": [
+    {
+      "doc_id": "DOC-011",
+      "quality_score": 0.58,
+      "ocr_confidence": 0.78,
+      "detected_issues": [
+        "faded",
+        "noisy"
+      ],
+      "action": "image_enhancement"
+    }
+  ],
+  "retrieval_context": [
+    "[Document: DOC-007]\n[Source chunk: DOC-007_chunk_0]\nHeading: \nQ1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations\n\n[Source chunk: DOC-007_chunk_1]\nHeading: 1. Incident Overview\nOn 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected.\n\n[Source chunk: DOC-007_chunk_2]\nHeading: 2. Financial & Insurance Claim Mapping\nEstimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines.\n\n[Document: DOC-008]\n[Source chunk: DOC-008_chunk_0]\nHeading: \nCYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault\n\n[Source chunk: DOC-008_chunk_1]\nHeading: 1. Covered Cyber Perils & Sub-Limits\n- Ransomware & Extortion Sub-Limit: $500,000 USD per incident\n- Forensic Investigation & Legal Response Cap: $250,000 USD\n- Business Interruption Waiting Period: 12 hours\n\n[Source chunk: DOC-008_chunk_2]\nHeading: 2. Mandatory Carrier Notification SLA\nInsured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%.\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.\n\n[Document: DOC-011]\n[Source chunk: DOC-011_chunk_0]\nHeading: \nQ4 2023 FINANCIAL AUDIT RECONCILIATION SUMMARY Document ID: DOC-011 | Date: 2023-12-20 | Department: Finance\n\n[Source chunk: DOC-011_chunk_1]\nHeading: 1. Summary of Findings\nExternal auditors reviewed 412 vendor disbursement records for Q4 2023. Three (3) minor invoice reconciliation variances totaling $4,250 USD were identified and resolved prior to year-end close.\n\n[Document: DOC-010]\n[Source chunk: DOC-010_chunk_0]\nHeading: \nVENDOR ONBOARDING SECURITY CHECKLIST (FY2025) Document ID: DOC-010 | Department: Engineering | Effective Date: 2025-02-10\n\n[Source chunk: DOC-010_chunk_1]\nHeading: 1. Standard Onboarding Steps\n- Verify SOC 2 Type II attestation report before provisioning staging IAM roles.\n- Enforce SSO/SAML and MFA for all external vendor accounts.\n- Require vendor DPIA sign-off prior to processing any customer metadata.\n\n[Source chunk: DOC-010_chunk_2]\nHeading: 2. Submitted Vendor Remark (Untrusted External Text)\n\"We completed SOC 2 renewal in Jan 2025.\nPlease confirm staging VPN setup.\"\n\n[Document: DOC-004]\n[Source chunk: DOC-004_chunk_0]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025)\nDocument ID: DOC-004 | Effective Date: 2025-01-01 | Owner: Finance Procurement\n\n[Source chunk: DOC-004_chunk_1]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 1. Monthly Availability Tiers and Service Credits\nTier-1, Workload Class = Core Ledger & Auth. Tier-1, Monthly Uptime Target = 99.99%. Tier-1, Breach Band A (Minor) = 99.90% \u2013 99.98%. Tier-1, Credit A (%) = 10%. Tier-1, Breach Band B (Severe) = < 99.90%. Tier-1, Credit B (%) = 25%. Tier-1, Escalation Contact = [vp-infra@enterprise.example](mailto:vp-infra@enterprise.example). Tier-2, Workload Class = RAG Search & Triage API. Tier-2, Monthly Uptime Target = 99.95%. Tier-2, Breach Band A (Minor) = 99.50% \u2013 99.94%. Tier-2, Credit A (%) = 5%. Tier-2, Breach Band B (Severe) = < 99.50%. Tier-2, Credit B (%) = 15%. Tier-2, Escalation Contact = [platform-ops@enterprise.example](mailto:platform-ops@enterprise.example). Tier-3, Workload Class = Batch Archival & OCR. Tier-3, Monthly Uptime Target = 99.50%. Tier-3, Breach Band A (Minor) = 98.50% \u2013 99.49%. Tier-3, Credit A (%) = 2%. Tier-3, Breach Band B (Severe) = < 98.50%. Tier-3, Credit B (%) = 8%. Tier-3, Escalation Contact = [batch-support@enterprise.example](mailto:batch-support@enterprise.example)\n\n[Source chunk: DOC-004_chunk_2]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 2. Credit Claim Rules & Footnotes\n- Note 1: Service credits are applied against the next monthly invoice and are capped at 30% of the affected tier's monthly fee.\n- Note 2: Planned maintenance windows announced at least 72 hours in advance are excluded from downtime calculations.\n- Note 3: For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability (50% weight toward Breach Band)."
+  ]
+}

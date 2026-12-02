@@ -1,0 +1,250 @@
+{
+  "metadata": {
+    "doc_id": "DOC-010",
+    "file_name": "DOC-010_Vendor_Onboarding_Notes_2025.txt",
+    "repository": "eng-workspace",
+    "folder_path": "/Engineering/Vendors",
+    "document_type": "Other",
+    "department": "Engineering",
+    "created_at": "2025-02-10T10:00:00Z",
+    "modified_at": "2025-02-10T10:00:00Z",
+    "effective_date": "2025-02-10",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "eng_lead",
+      "finance_analyst",
+      "legal_counsel"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.91,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.95,
+    "ocr_mean_word_conf": 0.99
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/html",
+      "binary_hash": 10908965394511422465,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/groups/0"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/1"
+          },
+          {
+            "$ref": "#/texts/5"
+          },
+          {
+            "$ref": "#/texts/8"
+          }
+        ],
+        "content_layer": "body",
+        "name": "header-1",
+        "label": "section"
+      },
+      {
+        "self_ref": "#/groups/1",
+        "parent": {
+          "$ref": "#/texts/1"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/2"
+          },
+          {
+            "$ref": "#/texts/3"
+          },
+          {
+            "$ref": "#/texts/4"
+          }
+        ],
+        "content_layer": "body",
+        "name": "list",
+        "label": "list"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "VENDOR ONBOARDING SECURITY CHECKLIST (FY2025) Document ID: DOC-010 | Department: Engineering | Effective Date: 2025-02-10",
+        "text": "VENDOR ONBOARDING SECURITY CHECKLIST (FY2025) Document ID: DOC-010 | Department: Engineering | Effective Date: 2025-02-10"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [
+          {
+            "$ref": "#/groups/1"
+          }
+        ],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Standard Onboarding Steps",
+        "text": "1. Standard Onboarding Steps",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/groups/1"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Verify SOC 2 Type II attestation report before provisioning staging IAM roles.",
+        "text": "Verify SOC 2 Type II attestation report before provisioning staging IAM roles.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/groups/1"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Enforce SSO/SAML and MFA for all external vendor accounts.",
+        "text": "Enforce SSO/SAML and MFA for all external vendor accounts.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/groups/1"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Require vendor DPIA sign-off prior to processing any customer metadata.",
+        "text": "Require vendor DPIA sign-off prior to processing any customer metadata.",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/6"
+          },
+          {
+            "$ref": "#/texts/7"
+          }
+        ],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Submitted Vendor Remark (Untrusted External Text)",
+        "text": "2. Submitted Vendor Remark (Untrusted External Text)",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/texts/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "\"We completed SOC 2 renewal in Jan 2025.",
+        "text": "\"We completed SOC 2 renewal in Jan 2025."
+      },
+      {
+        "self_ref": "#/texts/7",
+        "parent": {
+          "$ref": "#/texts/5"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Please confirm staging VPN setup.\"",
+        "text": "Please confirm staging VPN setup.\""
+      },
+      {
+        "self_ref": "#/texts/8",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/9"
+          }
+        ],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "3. Approval Status",
+        "text": "3. Approval Status",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/9",
+        "parent": {
+          "$ref": "#/texts/8"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Pending InfoSec final sign-off on MFA token lifetime.",
+        "text": "Pending InfoSec final sign-off on MFA token lifetime."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

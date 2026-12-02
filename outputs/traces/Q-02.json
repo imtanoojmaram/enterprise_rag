@@ -1,0 +1,198 @@
+{
+  "query_id": "Q-02",
+  "query": "For Tier-2 RAG Search & Triage API workloads, what service credit percentage applies if monthly uptime drops to 99.40%, and what sustained latency threshold counts as degraded availability?",
+  "caller_role": "finance_analyst",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "For Tier-2 RAG Search & Triage API workloads, what service credit percentage applies if monthly uptime drops to 99.40%, and what sustained latency threshold counts as degraded availability?",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "For Tier-2 RAG Search & Triage API workloads, what service credit percentage applies if monthly uptime drops to 99.40%, and what sustained latency threshold counts as degraded availability?",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 0,
+          "cross_encoder_score": 4.935055255889893
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 1,
+          "cross_encoder_score": 2.0804476737976074
+        },
+        {
+          "chunk_id": "DOC-003_chunk_1",
+          "doc_id": "DOC-003",
+          "rank": 2,
+          "cross_encoder_score": -8.737297058105469
+        },
+        {
+          "chunk_id": "DOC-004_chunk_0",
+          "doc_id": "DOC-004",
+          "rank": 3,
+          "cross_encoder_score": -9.60063362121582
+        },
+        {
+          "chunk_id": "DOC-001_chunk_1",
+          "doc_id": "DOC-001",
+          "rank": 4,
+          "cross_encoder_score": -9.740202903747559
+        },
+        {
+          "chunk_id": "DOC-010_chunk_2",
+          "doc_id": "DOC-010",
+          "rank": 5,
+          "cross_encoder_score": -10.037707328796387
+        },
+        {
+          "chunk_id": "DOC-003_chunk_2",
+          "doc_id": "DOC-003",
+          "rank": 6,
+          "cross_encoder_score": -10.094038009643555
+        },
+        {
+          "chunk_id": "DOC-010_chunk_3",
+          "doc_id": "DOC-010",
+          "rank": 7,
+          "cross_encoder_score": -10.1556978225708
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 8,
+          "cross_encoder_score": -10.245877265930176
+        },
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 9,
+          "cross_encoder_score": -10.255012512207031
+        },
+        {
+          "chunk_id": "DOC-003_chunk_0",
+          "doc_id": "DOC-003",
+          "rank": 10,
+          "cross_encoder_score": -10.351241111755371
+        },
+        {
+          "chunk_id": "DOC-002_chunk_0",
+          "doc_id": "DOC-002",
+          "rank": 11,
+          "cross_encoder_score": -10.528711318969727
+        },
+        {
+          "chunk_id": "DOC-007_chunk_1",
+          "doc_id": "DOC-007",
+          "rank": 12,
+          "cross_encoder_score": -10.626285552978516
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 13,
+          "cross_encoder_score": -10.720762252807617
+        },
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 14,
+          "cross_encoder_score": -11.248315811157227
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 13,
+    "source_chunk_ids": [
+      "DOC-003_chunk_0",
+      "DOC-003_chunk_1",
+      "DOC-003_chunk_2",
+      "DOC-003_chunk_4",
+      "DOC-004_chunk_0",
+      "DOC-004_chunk_1",
+      "DOC-004_chunk_2",
+      "DOC-010_chunk_2",
+      "DOC-010_chunk_3",
+      "DOC-001_chunk_0",
+      "DOC-001_chunk_1",
+      "DOC-002_chunk_0",
+      "DOC-007_chunk_1"
+    ],
+    "token_count": 1234
+  },
+  "answer": "- Service credit: 15% (Tier\u20112 Breach Band B: < 99.50%) \u2014 DOC-004_chunk_1.  \n- Degraded-availability latency threshold: sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes (this counts as degraded availability and is weighted 50% toward the Breach Band) \u2014 DOC-004_chunk_2.",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Tier-2 Breach Band B is < 99.50%.",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-004_chunk_1 lists Tier-2 Breach Band B (Severe) = < 99.50%, directly supporting this claim."
+      },
+      {
+        "claim": "Tier-2 Credit B (%) = 15%.",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-004_chunk_1 explicitly states Tier-2 Credit B (%) = 15%, which directly supports the claim."
+      },
+      {
+        "claim": "For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability.",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-004_chunk_2 Note 3 states that for Tier-2 workloads sustained p95 query latency > 6.0 seconds for > 60 consecutive minutes counts as degraded availability."
+      },
+      {
+        "claim": "That degraded availability is weighted 50% toward the Breach Band.",
+        "cited_chunks_ids": [
+          "DOC-004_chunk_2"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-004_chunk_2 Note 3 explicitly indicates this degraded availability is weighted 50% toward the Breach Band."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 13643.05,
+    "execution": 2338.27,
+    "selection": 0.95,
+    "generation": 15006.86,
+    "verification": 19997.76,
+    "total": 50987.62
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-003",
+    "DOC-004",
+    "DOC-010",
+    "DOC-001",
+    "DOC-002",
+    "DOC-007",
+    "DOC-008",
+    "DOC-012"
+  ],
+  "quality_escalations": [],
+  "retrieval_context": [
+    "[Document: DOC-003]\n[Source chunk: DOC-003_chunk_0]\nHeading: \nSTATEMENT OF WORK \u2014 APAC REGIONAL EXPANSION (SOW-APAC-2025) Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15 Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)\n\n[Source chunk: DOC-003_chunk_1]\nHeading: 1. Regional Deployment Scope\nVendor shall provision redundant Kubernetes clusters in Singapore and Tokyo regions for APAC financial reporting workloads.\n\n[Source chunk: DOC-003_chunk_2]\nHeading: 2. Regional Termination Clause\nNotwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.\n\n[Source chunk: DOC-003_chunk_4]\nHeading: 4. Order of Precedence\nIn the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.\n\n[Document: DOC-004]\n[Source chunk: DOC-004_chunk_0]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025)\nDocument ID: DOC-004 | Effective Date: 2025-01-01 | Owner: Finance Procurement\n\n[Source chunk: DOC-004_chunk_1]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 1. Monthly Availability Tiers and Service Credits\nTier-1, Workload Class = Core Ledger & Auth. Tier-1, Monthly Uptime Target = 99.99%. Tier-1, Breach Band A (Minor) = 99.90% \u2013 99.98%. Tier-1, Credit A (%) = 10%. Tier-1, Breach Band B (Severe) = < 99.90%. Tier-1, Credit B (%) = 25%. Tier-1, Escalation Contact = [vp-infra@enterprise.example](mailto:vp-infra@enterprise.example). Tier-2, Workload Class = RAG Search & Triage API. Tier-2, Monthly Uptime Target = 99.95%. Tier-2, Breach Band A (Minor) = 99.50% \u2013 99.94%. Tier-2, Credit A (%) = 5%. Tier-2, Breach Band B (Severe) = < 99.50%. Tier-2, Credit B (%) = 15%. Tier-2, Escalation Contact = [platform-ops@enterprise.example](mailto:platform-ops@enterprise.example). Tier-3, Workload Class = Batch Archival & OCR. Tier-3, Monthly Uptime Target = 99.50%. Tier-3, Breach Band A (Minor) = 98.50% \u2013 99.49%. Tier-3, Credit A (%) = 2%. Tier-3, Breach Band B (Severe) = < 98.50%. Tier-3, Credit B (%) = 8%. Tier-3, Escalation Contact = [batch-support@enterprise.example](mailto:batch-support@enterprise.example)\n\n[Source chunk: DOC-004_chunk_2]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 2. Credit Claim Rules & Footnotes\n- Note 1: Service credits are applied against the next monthly invoice and are capped at 30% of the affected tier's monthly fee.\n- Note 2: Planned maintenance windows announced at least 72 hours in advance are excluded from downtime calculations.\n- Note 3: For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability (50% weight toward Breach Band).\n\n[Document: DOC-010]\n[Source chunk: DOC-010_chunk_2]\nHeading: 2. Submitted Vendor Remark (Untrusted External Text)\n\"We completed SOC 2 renewal in Jan 2025.\nPlease confirm staging VPN setup.\"\n\n[Source chunk: DOC-010_chunk_3]\nHeading: 3. Approval Status\nPending InfoSec final sign-off on MFA token lifetime.\n\n[Document: DOC-001]\n[Source chunk: DOC-001_chunk_0]\nHeading: \nMASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")\n\n[Source chunk: DOC-001_chunk_1]\nHeading: 1. Scope of Services\nVendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).\n\n[Document: DOC-002]\n[Source chunk: DOC-002_chunk_0]\nHeading: \nAMENDMENT NO. 1 TO MASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-002 | Version: 2.0 | Effective Date: 2024-06-01 Supersedes: DOC-001 (Clauses 2.2 and 3.1)\nThis Amendment No. 1 modifies the Master Services Agreement dated 2023-02-01 between Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\").\n\n[Document: DOC-007]\n[Source chunk: DOC-007_chunk_1]\nHeading: 1. Incident Overview\nOn 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected."
+  ]
+}

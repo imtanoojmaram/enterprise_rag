@@ -1,0 +1,16 @@
+STATEMENT OF WORK — APAC REGIONAL EXPANSION (SOW-APAC-2025)
+Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15
+Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)
+
+1. Regional Deployment Scope
+Vendor shall provision redundant Kubernetes clusters in Singapore and Tokyo regions for APAC financial reporting workloads.
+
+2. Regional Termination Clause
+Notwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.
+
+3. Regional Liability Sub-Cap
+For incidents isolated to the APAC region, Vendor's regional liability sub-cap is set at one hundred thousand US dollars ($100,000), unless superseded by a mutually signed global addendum.
+
+4. Order of Precedence
+In the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.
+

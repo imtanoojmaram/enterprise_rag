@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "doc_id": "DOC-007",
+    "file_name": "DOC-007_Incident_Report_2025_Q1.txt",
+    "repository": "finance-shared-drive",
+    "folder_path": "/Finance/2025",
+    "document_type": "Financial",
+    "department": "Finance",
+    "created_at": "2025-03-28T15:00:00Z",
+    "modified_at": "2025-03-28T15:00:00Z",
+    "effective_date": "2025-03-28",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "finance_analyst",
+      "legal_counsel",
+      "risk_officer",
+      "eng_lead"
+    ],
+    "classification": "Confidential",
+    "quality_score": 0.94,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.96,
+    "ocr_mean_word_conf": 0.99
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 2829945382398315699,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/texts/2"
+        },
+        {
+          "$ref": "#/texts/3"
+        },
+        {
+          "$ref": "#/texts/4"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Q1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations",
+        "text": "Q1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Incident Overview",
+        "text": "1. Incident Overview",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "On 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected.",
+        "text": "On 2025-02-19, an external vendor VPN credential compromise triggered unauthorized encryption attempts on two staging file servers in the APAC Finance environment. Production ledger databases were unaffected."
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Financial & Insurance Claim Mapping",
+        "text": "2. Financial & Insurance Claim Mapping",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Estimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines.",
+        "text": "Estimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}

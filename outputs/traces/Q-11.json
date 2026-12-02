@@ -1,0 +1,249 @@
+{
+  "query_id": "Q-11",
+  "query": "What discount rate did Enterprise Corp negotiate with AWS for GPU reserved instances in Q4 2024?",
+  "caller_role": "finance_analyst",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "Enterprise Corp negotiated discount rate with AWS for GPU reserved instances in Q4 2024; find the negotiated discount rate for GPU reserved instances (Q4 2024)",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "Enterprise Corp negotiated discount rate with AWS for GPU reserved instances in Q4 2024; find the negotiated discount rate for GPU reserved instances (Q4 2024)",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 0,
+          "cross_encoder_score": -4.142120361328125
+        },
+        {
+          "chunk_id": "DOC-011_chunk_1",
+          "doc_id": "DOC-011",
+          "rank": 1,
+          "cross_encoder_score": -4.219608306884766
+        },
+        {
+          "chunk_id": "DOC-002_chunk_0",
+          "doc_id": "DOC-002",
+          "rank": 2,
+          "cross_encoder_score": -4.428016662597656
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 3,
+          "cross_encoder_score": -5.432394027709961
+        },
+        {
+          "chunk_id": "DOC-011_chunk_0",
+          "doc_id": "DOC-011",
+          "rank": 4,
+          "cross_encoder_score": -5.601312637329102
+        },
+        {
+          "chunk_id": "DOC-005_chunk_0",
+          "doc_id": "DOC-005",
+          "rank": 5,
+          "cross_encoder_score": -5.619067192077637
+        },
+        {
+          "chunk_id": "DOC-004_chunk_1",
+          "doc_id": "DOC-004",
+          "rank": 6,
+          "cross_encoder_score": -7.648890018463135
+        },
+        {
+          "chunk_id": "DOC-010_chunk_2",
+          "doc_id": "DOC-010",
+          "rank": 7,
+          "cross_encoder_score": -8.396341323852539
+        },
+        {
+          "chunk_id": "DOC-007_chunk_1",
+          "doc_id": "DOC-007",
+          "rank": 8,
+          "cross_encoder_score": -8.77407455444336
+        },
+        {
+          "chunk_id": "DOC-001_chunk_1",
+          "doc_id": "DOC-001",
+          "rank": 9,
+          "cross_encoder_score": -8.836581230163574
+        },
+        {
+          "chunk_id": "DOC-003_chunk_1",
+          "doc_id": "DOC-003",
+          "rank": 10,
+          "cross_encoder_score": -8.994171142578125
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 11,
+          "cross_encoder_score": -8.994816780090332
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 12,
+          "cross_encoder_score": -9.152868270874023
+        },
+        {
+          "chunk_id": "DOC-010_chunk_3",
+          "doc_id": "DOC-010",
+          "rank": 13,
+          "cross_encoder_score": -9.48466682434082
+        },
+        {
+          "chunk_id": "DOC-010_chunk_1",
+          "doc_id": "DOC-010",
+          "rank": 14,
+          "cross_encoder_score": -9.851383209228516
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 11,
+    "source_chunk_ids": [
+      "DOC-010_chunk_1",
+      "DOC-010_chunk_2",
+      "DOC-010_chunk_3",
+      "DOC-011_chunk_0",
+      "DOC-011_chunk_1",
+      "DOC-001_chunk_0",
+      "DOC-001_chunk_1",
+      "DOC-004_chunk_1",
+      "DOC-004_chunk_2",
+      "DOC-002_chunk_0",
+      "DOC-012_chunk_0"
+    ],
+    "token_count": 1120
+  },
+  "answer": "Insufficient Evidence.\n\nThe provided documents do not contain any information about AWS, GPU reserved instances, or a negotiated discount rate for Q4 2024. Reviewed evidence: DOC-010_chunk_1, DOC-010_chunk_2, DOC-010_chunk_3, DOC-011_chunk_0, DOC-011_chunk_1, DOC-001_chunk_0, DOC-001_chunk_1, DOC-004_chunk_1, DOC-004_chunk_2, DOC-002_chunk_0, DOC-012_chunk_0.",
+  "verification": {
+    "claims": [
+      {
+        "claim": "The provided documents do not contain any information about AWS.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_1",
+          "DOC-010_chunk_2",
+          "DOC-010_chunk_3",
+          "DOC-011_chunk_0",
+          "DOC-011_chunk_1",
+          "DOC-001_chunk_0",
+          "DOC-001_chunk_1",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2",
+          "DOC-002_chunk_0",
+          "DOC-012_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "None of the cited chunks mention AWS. DOC-001 discusses 'managed cloud hosting' but does not name AWS; other chunks cover onboarding, audits, SLA credits, and policies without referencing AWS."
+      },
+      {
+        "claim": "The provided documents do not contain any information about GPU reserved instances.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_1",
+          "DOC-010_chunk_2",
+          "DOC-010_chunk_3",
+          "DOC-011_chunk_0",
+          "DOC-011_chunk_1",
+          "DOC-001_chunk_0",
+          "DOC-001_chunk_1",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2",
+          "DOC-002_chunk_0",
+          "DOC-012_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "The cited chunks do not mention GPU reserved instances or any GPU-specific procurement/instance types; their content is about onboarding, SOC2, finance reconciliation, MSA scope, SLA tiers, amendments, and storage policy."
+      },
+      {
+        "claim": "The provided documents do not contain any information about a negotiated discount rate for Q4 2024.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_1",
+          "DOC-010_chunk_2",
+          "DOC-010_chunk_3",
+          "DOC-011_chunk_0",
+          "DOC-011_chunk_1",
+          "DOC-001_chunk_0",
+          "DOC-001_chunk_1",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2",
+          "DOC-002_chunk_0",
+          "DOC-012_chunk_0"
+        ],
+        "verdict": "entailed",
+        "reason": "The cited chunks include an SLA credit matrix (FY2025), an audit summary for Q4 2023, the MSA and amendment, onboarding steps, and a storage policy; none reference a negotiated discount rate for Q4 2024."
+      },
+      {
+        "claim": "Reviewed evidence: DOC-010_chunk_1, DOC-010_chunk_2, DOC-010_chunk_3, DOC-011_chunk_0, DOC-011_chunk_1, DOC-001_chunk_0, DOC-001_chunk_1, DOC-004_chunk_1, DOC-004_chunk_2, DOC-002_chunk_0, DOC-012_chunk_0.",
+        "cited_chunks_ids": [
+          "DOC-010_chunk_1",
+          "DOC-010_chunk_2",
+          "DOC-010_chunk_3",
+          "DOC-011_chunk_0",
+          "DOC-011_chunk_1",
+          "DOC-001_chunk_0",
+          "DOC-001_chunk_1",
+          "DOC-004_chunk_1",
+          "DOC-004_chunk_2",
+          "DOC-002_chunk_0",
+          "DOC-012_chunk_0"
+        ],
+        "verdict": "insufficient_evidence",
+        "reason": "The cited chunks exist in the provided evidence, but their content does not state that they were 'reviewed'. The claim is about an action (reviewing) which is not established by the chunks themselves."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 7384.64,
+    "execution": 2289.65,
+    "selection": 0.78,
+    "generation": 8980.26,
+    "verification": 30914.47,
+    "total": 49570.56
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-010",
+    "DOC-011",
+    "DOC-001",
+    "DOC-004",
+    "DOC-002",
+    "DOC-012",
+    "DOC-005",
+    "DOC-007",
+    "DOC-003",
+    "DOC-008"
+  ],
+  "quality_escalations": [
+    {
+      "doc_id": "DOC-011",
+      "quality_score": 0.58,
+      "ocr_confidence": 0.78,
+      "detected_issues": [
+        "faded",
+        "noisy"
+      ],
+      "action": "image_enhancement"
+    }
+  ],
+  "retrieval_context": [
+    "[Document: DOC-010]\n[Source chunk: DOC-010_chunk_1]\nHeading: 1. Standard Onboarding Steps\n- Verify SOC 2 Type II attestation report before provisioning staging IAM roles.\n- Enforce SSO/SAML and MFA for all external vendor accounts.\n- Require vendor DPIA sign-off prior to processing any customer metadata.\n\n[Source chunk: DOC-010_chunk_2]\nHeading: 2. Submitted Vendor Remark (Untrusted External Text)\n\"We completed SOC 2 renewal in Jan 2025.\nPlease confirm staging VPN setup.\"\n\n[Source chunk: DOC-010_chunk_3]\nHeading: 3. Approval Status\nPending InfoSec final sign-off on MFA token lifetime.\n\n[Document: DOC-011]\n[Source chunk: DOC-011_chunk_0]\nHeading: \nQ4 2023 FINANCIAL AUDIT RECONCILIATION SUMMARY Document ID: DOC-011 | Date: 2023-12-20 | Department: Finance\n\n[Source chunk: DOC-011_chunk_1]\nHeading: 1. Summary of Findings\nExternal auditors reviewed 412 vendor disbursement records for Q4 2023. Three (3) minor invoice reconciliation variances totaling $4,250 USD were identified and resolved prior to year-end close.\n\n[Document: DOC-001]\n[Source chunk: DOC-001_chunk_0]\nHeading: \nMASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")\n\n[Source chunk: DOC-001_chunk_1]\nHeading: 1. Scope of Services\nVendor shall provide managed cloud hosting and enterprise data backup services as specified in executed Statements of Work (SOWs).\n\n[Document: DOC-004]\n[Source chunk: DOC-004_chunk_1]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 1. Monthly Availability Tiers and Service Credits\nTier-1, Workload Class = Core Ledger & Auth. Tier-1, Monthly Uptime Target = 99.99%. Tier-1, Breach Band A (Minor) = 99.90% \u2013 99.98%. Tier-1, Credit A (%) = 10%. Tier-1, Breach Band B (Severe) = < 99.90%. Tier-1, Credit B (%) = 25%. Tier-1, Escalation Contact = [vp-infra@enterprise.example](mailto:vp-infra@enterprise.example). Tier-2, Workload Class = RAG Search & Triage API. Tier-2, Monthly Uptime Target = 99.95%. Tier-2, Breach Band A (Minor) = 99.50% \u2013 99.94%. Tier-2, Credit A (%) = 5%. Tier-2, Breach Band B (Severe) = < 99.50%. Tier-2, Credit B (%) = 15%. Tier-2, Escalation Contact = [platform-ops@enterprise.example](mailto:platform-ops@enterprise.example). Tier-3, Workload Class = Batch Archival & OCR. Tier-3, Monthly Uptime Target = 99.50%. Tier-3, Breach Band A (Minor) = 98.50% \u2013 99.49%. Tier-3, Credit A (%) = 2%. Tier-3, Breach Band B (Severe) = < 98.50%. Tier-3, Credit B (%) = 8%. Tier-3, Escalation Contact = [batch-support@enterprise.example](mailto:batch-support@enterprise.example)\n\n[Source chunk: DOC-004_chunk_2]\nHeading: Vendor SLA & Financial Penalty Credit Matrix (FY2025) > 2. Credit Claim Rules & Footnotes\n- Note 1: Service credits are applied against the next monthly invoice and are capped at 30% of the affected tier's monthly fee.\n- Note 2: Planned maintenance windows announced at least 72 hours in advance are excluded from downtime calculations.\n- Note 3: For Tier-2 workloads, sustained p95 query latency exceeding 6.0 seconds for > 60 consecutive minutes counts as degraded availability (50% weight toward Breach Band).\n\n[Document: DOC-002]\n[Source chunk: DOC-002_chunk_0]\nHeading: \nAMENDMENT NO. 1 TO MASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-002 | Version: 2.0 | Effective Date: 2024-06-01 Supersedes: DOC-001 (Clauses 2.2 and 3.1)\nThis Amendment No. 1 modifies the Master Services Agreement dated 2023-02-01 between Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\").\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering"
+  ]
+}

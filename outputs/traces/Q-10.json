@@ -1,0 +1,292 @@
+{
+  "query_id": "Q-10",
+  "query": "How long must executed legal contracts be retained, and what is the mandated retention period for employee medical records?",
+  "caller_role": "eng_lead",
+  "plan": {
+    "intent": "qa",
+    "steps": [
+      {
+        "step_id": "s1",
+        "operation": "semantic_search",
+        "query": "What is the required retention period for executed legal contracts (signed agreements) according to company/legal policy? Retrieve documents or policy sections that state a retention duration for executed contracts and include source metadata.",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      },
+      {
+        "step_id": "s2",
+        "operation": "semantic_search",
+        "query": "What is the mandated retention period for employee medical records (e.g., OSHA, HIPAA, or company HR policy)? Retrieve documents or policy sections that state the retention duration for employee medical/medical-related records and include source metadata.",
+        "depends_on": [],
+        "aggregation_op": null,
+        "filters": null
+      }
+    ]
+  },
+  "steps": [
+    {
+      "step_id": "s1",
+      "step_operation": "semantic_search",
+      "resolved_query": "What is the required retention period for executed legal contracts (signed agreements) according to company/legal policy? Retrieve documents or policy sections that state a retention duration for executed contracts and include source metadata.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 0,
+          "cross_encoder_score": 5.084372043609619
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 1,
+          "cross_encoder_score": -1.1351490020751953
+        },
+        {
+          "chunk_id": "DOC-001_chunk_2",
+          "doc_id": "DOC-001",
+          "rank": 2,
+          "cross_encoder_score": -3.8148365020751953
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 3,
+          "cross_encoder_score": -3.847491502761841
+        },
+        {
+          "chunk_id": "DOC-001_chunk_3",
+          "doc_id": "DOC-001",
+          "rank": 4,
+          "cross_encoder_score": -4.159708499908447
+        },
+        {
+          "chunk_id": "DOC-002_chunk_1",
+          "doc_id": "DOC-002",
+          "rank": 5,
+          "cross_encoder_score": -4.839781761169434
+        },
+        {
+          "chunk_id": "DOC-003_chunk_2",
+          "doc_id": "DOC-003",
+          "rank": 6,
+          "cross_encoder_score": -5.274299144744873
+        },
+        {
+          "chunk_id": "DOC-001_chunk_5",
+          "doc_id": "DOC-001",
+          "rank": 7,
+          "cross_encoder_score": -5.452491760253906
+        },
+        {
+          "chunk_id": "DOC-002_chunk_3",
+          "doc_id": "DOC-002",
+          "rank": 8,
+          "cross_encoder_score": -5.986025810241699
+        },
+        {
+          "chunk_id": "DOC-008_chunk_1",
+          "doc_id": "DOC-008",
+          "rank": 9,
+          "cross_encoder_score": -6.301120758056641
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 10,
+          "cross_encoder_score": -7.044303894042969
+        },
+        {
+          "chunk_id": "DOC-001_chunk_0",
+          "doc_id": "DOC-001",
+          "rank": 11,
+          "cross_encoder_score": -7.211451053619385
+        },
+        {
+          "chunk_id": "DOC-010_chunk_1",
+          "doc_id": "DOC-010",
+          "rank": 12,
+          "cross_encoder_score": -7.406152725219727
+        },
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 13,
+          "cross_encoder_score": -8.912088394165039
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 14,
+          "cross_encoder_score": -9.125513076782227
+        }
+      ]
+    },
+    {
+      "step_id": "s2",
+      "step_operation": "semantic_search",
+      "resolved_query": "What is the mandated retention period for employee medical records (e.g., OSHA, HIPAA, or company HR policy)? Retrieve documents or policy sections that state the retention duration for employee medical/medical-related records and include source metadata.",
+      "acl_filters": {},
+      "pre_rerank": [],
+      "post_rerank": [
+        {
+          "chunk_id": "DOC-012_chunk_1",
+          "doc_id": "DOC-012",
+          "rank": 0,
+          "cross_encoder_score": 3.2575228214263916
+        },
+        {
+          "chunk_id": "DOC-012_chunk_0",
+          "doc_id": "DOC-012",
+          "rank": 1,
+          "cross_encoder_score": 0.20553655922412872
+        },
+        {
+          "chunk_id": "DOC-003_chunk_4",
+          "doc_id": "DOC-003",
+          "rank": 2,
+          "cross_encoder_score": -3.5789363384246826
+        },
+        {
+          "chunk_id": "DOC-001_chunk_3",
+          "doc_id": "DOC-001",
+          "rank": 3,
+          "cross_encoder_score": -3.7568418979644775
+        },
+        {
+          "chunk_id": "DOC-001_chunk_5",
+          "doc_id": "DOC-001",
+          "rank": 4,
+          "cross_encoder_score": -3.884746551513672
+        },
+        {
+          "chunk_id": "DOC-002_chunk_3",
+          "doc_id": "DOC-002",
+          "rank": 5,
+          "cross_encoder_score": -4.056179046630859
+        },
+        {
+          "chunk_id": "DOC-001_chunk_4",
+          "doc_id": "DOC-001",
+          "rank": 6,
+          "cross_encoder_score": -4.177607536315918
+        },
+        {
+          "chunk_id": "DOC-003_chunk_2",
+          "doc_id": "DOC-003",
+          "rank": 7,
+          "cross_encoder_score": -4.488127708435059
+        },
+        {
+          "chunk_id": "DOC-010_chunk_0",
+          "doc_id": "DOC-010",
+          "rank": 8,
+          "cross_encoder_score": -4.645638465881348
+        },
+        {
+          "chunk_id": "DOC-002_chunk_1",
+          "doc_id": "DOC-002",
+          "rank": 9,
+          "cross_encoder_score": -4.759255409240723
+        },
+        {
+          "chunk_id": "DOC-007_chunk_0",
+          "doc_id": "DOC-007",
+          "rank": 10,
+          "cross_encoder_score": -4.930513381958008
+        },
+        {
+          "chunk_id": "DOC-008_chunk_0",
+          "doc_id": "DOC-008",
+          "rank": 11,
+          "cross_encoder_score": -5.508090496063232
+        },
+        {
+          "chunk_id": "DOC-003_chunk_0",
+          "doc_id": "DOC-003",
+          "rank": 12,
+          "cross_encoder_score": -5.544947147369385
+        },
+        {
+          "chunk_id": "DOC-004_chunk_2",
+          "doc_id": "DOC-004",
+          "rank": 13,
+          "cross_encoder_score": -6.681329727172852
+        },
+        {
+          "chunk_id": "DOC-007_chunk_2",
+          "doc_id": "DOC-007",
+          "rank": 14,
+          "cross_encoder_score": -7.610431671142578
+        }
+      ]
+    }
+  ],
+  "context": {
+    "group_count": 6,
+    "source_chunk_count": 16,
+    "source_chunk_ids": [
+      "DOC-001_chunk_0",
+      "DOC-001_chunk_2",
+      "DOC-001_chunk_3",
+      "DOC-001_chunk_4",
+      "DOC-001_chunk_5",
+      "DOC-003_chunk_0",
+      "DOC-003_chunk_2",
+      "DOC-003_chunk_4",
+      "DOC-012_chunk_0",
+      "DOC-012_chunk_1",
+      "DOC-002_chunk_1",
+      "DOC-002_chunk_3",
+      "DOC-008_chunk_0",
+      "DOC-008_chunk_1",
+      "DOC-007_chunk_0",
+      "DOC-007_chunk_2"
+    ],
+    "token_count": 1089
+  },
+  "answer": "- Executed legal contracts and amendments: Retain for 7 years after contract expiration or termination (DOC-012_chunk_1).\n\n- Employee medical records: Insufficient evidence in the provided documents to state a mandated retention period; the supplied retention policy (DOC-012_chunk_1) does not specify employee medical records.",
+  "verification": {
+    "claims": [
+      {
+        "claim": "Executed legal contracts and amendments: Retain for 7 years after contract expiration or termination (DOC-012_chunk_1).",
+        "cited_chunks_ids": [
+          "DOC-012_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-012_chunk_1 explicitly lists 'Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination,' which directly supports the claim."
+      },
+      {
+        "claim": "Employee medical records: Insufficient evidence in the provided documents to state a mandated retention period; the supplied retention policy (DOC-012_chunk_1) does not specify employee medical records.",
+        "cited_chunks_ids": [
+          "DOC-012_chunk_1"
+        ],
+        "verdict": "entailed",
+        "reason": "DOC-012_chunk_1 enumerates mandatory retention categories (financial audit records, executed legal contracts, insurance policies, operational logs) and does not mention employee medical records, supporting the assertion that the cited retention policy does not specify a retention period for them."
+      }
+    ]
+  },
+  "latency_ms": {
+    "planning": 10936.97,
+    "execution": 4301.12,
+    "selection": 0.86,
+    "generation": 10998.42,
+    "verification": 23514.37,
+    "total": 49752.47
+  },
+  "retrieval_ranked_doc_ids": [
+    "DOC-001",
+    "DOC-003",
+    "DOC-012",
+    "DOC-002",
+    "DOC-008",
+    "DOC-007",
+    "DOC-010",
+    "DOC-004"
+  ],
+  "quality_escalations": [],
+  "retrieval_context": [
+    "[Document: DOC-001]\n[Source chunk: DOC-001_chunk_0]\nHeading: \nMASTER SERVICES AGREEMENT (MSA-2023) Document ID: DOC-001 | Version: 1.0 | Effective Date: 2023-02-01 Parties: Enterprise Corp (\"Client\") and NorthStar Cloud Solutions (\"Vendor\")\n\n[Source chunk: DOC-001_chunk_2]\nHeading: 2. Term and Termination > 2.1 Initial Term\nThis Agreement remains in effect for three (3) years from the Effective Date.\n\n[Source chunk: DOC-001_chunk_3]\nHeading: 2. Term and Termination > 2.2 Termination for Convenience\nEither party may terminate this Agreement or any active SOW by providing thirty (30) calendar days prior written notice to the other party.\n\n[Source chunk: DOC-001_chunk_4]\nHeading: 3. Limitation of Liability > 3.1 General Liability Cap\nExcept for indemnification obligations, Vendor's aggregate cumulative liability arising out of or related to this Agreement shall not exceed fifty thousand US dollars ($50,000).\n\n[Source chunk: DOC-001_chunk_5]\nHeading: 4. Governing Law\nThis Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without regard to conflict-of-law principles.\n\n[Document: DOC-003]\n[Source chunk: DOC-003_chunk_0]\nHeading: \nSTATEMENT OF WORK \u2014 APAC REGIONAL EXPANSION (SOW-APAC-2025) Document ID: DOC-003 | Version: 1.0 | Effective Date: 2025-01-15 Master Agreement Reference: MSA-2023 (NorthStar Cloud Solutions)\n\n[Source chunk: DOC-003_chunk_2]\nHeading: 2. Regional Termination Clause\nNotwithstanding Section 2.2 of the Master Services Agreement, either party may terminate this APAC SOW upon forty-five (45) calendar days written notice due to regional regulatory filing cycles.\n\n[Source chunk: DOC-003_chunk_4]\nHeading: 4. Order of Precedence\nIn the event of conflict between this SOW and the Master Services Agreement, this SOW specifies regional operational exceptions; however, legal counsel must review any variance in notice period or liability cap prior to termination.\n\n[Document: DOC-012]\n[Source chunk: DOC-012_chunk_0]\nHeading: \nENTERPRISE STORAGE & RECORD RETENTION POLICY (2024) Document ID: DOC-012 | Effective Date: 2024-03-01 | Department: Engineering\n\n[Source chunk: DOC-012_chunk_1]\nHeading: 1. Mandatory Retention Periods\n- Financial Audit Records & Tax Filings: Retain for 7 years from fiscal year close.\n- Executed Legal Contracts & Amendments: Retain for 7 years after contract expiration or termination.\n- Insurance Policies & Endorsements: Retain for 10 years after policy expiration.\n- Operational & Staging System Logs: Purge automatically after 18 months unless placed on legal hold.\n\n[Document: DOC-002]\n[Source chunk: DOC-002_chunk_1]\nHeading: 1. Amendment to Termination Notice (Supersedes Clause 2.2 of DOC-001)\nSection 2.2 of the original Agreement is hereby deleted in its entirety and replaced with the following: \"Either party may terminate this Agreement for convenience by providing sixty (60) calendar days prior written notice.\"\n\n[Source chunk: DOC-002_chunk_3]\nHeading: 3. Survival of Remaining Terms\nAll other provisions of DOC-001, including Delaware governing law, remain unchanged and in full force.\n\n[Document: DOC-008]\n[Source chunk: DOC-008_chunk_0]\nHeading: \nCYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault\n\n[Source chunk: DOC-008_chunk_1]\nHeading: 1. Covered Cyber Perils & Sub-Limits\n- Ransomware & Extortion Sub-Limit: $500,000 USD per incident\n- Forensic Investigation & Legal Response Cap: $250,000 USD\n- Business Interruption Waiting Period: 12 hours\n\n[Document: DOC-007]\n[Source chunk: DOC-007_chunk_0]\nHeading: \nQ1 2025 SECURITY & INFRASTRUCTURE INCIDENT SUMMARY Document ID: DOC-007 | Date: 2025-03-28 | Author: Risk & Finance Operations\n\n[Source chunk: DOC-007_chunk_2]\nHeading: 2. Financial & Insurance Claim Mapping\nEstimated forensic containment and recovery cost: $185,000 USD. Finance Risk Operations has initiated reimbursement review under active Cyber Endorsement Policy_Ref: INS-8842. Refer to the Compliance Vault Cyber Insurance Endorsement (INS-8842) for applicable ransomware sub-limits, waiting periods, and carrier notification deadlines."
+  ]
+}

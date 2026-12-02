@@ -1,0 +1,188 @@
+{
+  "metadata": {
+    "doc_id": "DOC-008",
+    "file_name": "DOC-008_Cyber_Insurance_Endorsement_INS-8842.txt",
+    "repository": "compliance-vault",
+    "folder_path": "/Insurance/Policies",
+    "document_type": "Insurance",
+    "department": "Risk",
+    "created_at": "2024-09-01T09:00:00Z",
+    "modified_at": "2024-09-01T09:00:00Z",
+    "effective_date": "2024-09-01",
+    "version": "1.0",
+    "supersedes": null,
+    "acl_roles": [
+      "finance_analyst",
+      "legal_counsel",
+      "risk_officer",
+      "eng_lead"
+    ],
+    "classification": "Internal",
+    "quality_score": 0.93,
+    "detected_issues": [],
+    "recommended_action": "none",
+    "triage_confidence": 0.97,
+    "ocr_mean_word_conf": 0.99
+  },
+  "parsed_data": {
+    "schema_name": "DoclingDocument",
+    "version": "1.11.0",
+    "name": "2026-11-24_01-05-18",
+    "origin": {
+      "mimetype": "text/markdown",
+      "binary_hash": 1648997579134854406,
+      "filename": "2026-11-24_01-05-18.md"
+    },
+    "furniture": {
+      "self_ref": "#/furniture",
+      "children": [],
+      "content_layer": "furniture",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "body": {
+      "self_ref": "#/body",
+      "children": [
+        {
+          "$ref": "#/texts/0"
+        },
+        {
+          "$ref": "#/texts/1"
+        },
+        {
+          "$ref": "#/groups/0"
+        },
+        {
+          "$ref": "#/texts/5"
+        },
+        {
+          "$ref": "#/texts/6"
+        }
+      ],
+      "content_layer": "body",
+      "name": "_root_",
+      "label": "unspecified"
+    },
+    "groups": [
+      {
+        "self_ref": "#/groups/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [
+          {
+            "$ref": "#/texts/2"
+          },
+          {
+            "$ref": "#/texts/3"
+          },
+          {
+            "$ref": "#/texts/4"
+          }
+        ],
+        "content_layer": "body",
+        "name": "list",
+        "label": "list"
+      }
+    ],
+    "texts": [
+      {
+        "self_ref": "#/texts/0",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "CYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault",
+        "text": "CYBER LIABILITY & RANSOMWARE ENDORSEMENT SCHEDULE Document ID: DOC-008 | Policy_Ref: INS-8842 | Effective Date: 2024-09-01 Repository: compliance-vault"
+      },
+      {
+        "self_ref": "#/texts/1",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "1. Covered Cyber Perils & Sub-Limits",
+        "text": "1. Covered Cyber Perils & Sub-Limits",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/2",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Ransomware & Extortion Sub-Limit: $500,000 USD per incident",
+        "text": "Ransomware & Extortion Sub-Limit: $500,000 USD per incident",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/3",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Forensic Investigation & Legal Response Cap: $250,000 USD",
+        "text": "Forensic Investigation & Legal Response Cap: $250,000 USD",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/4",
+        "parent": {
+          "$ref": "#/groups/0"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "list_item",
+        "prov": [],
+        "orig": "Business Interruption Waiting Period: 12 hours",
+        "text": "Business Interruption Waiting Period: 12 hours",
+        "enumerated": false,
+        "marker": ""
+      },
+      {
+        "self_ref": "#/texts/5",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "section_header",
+        "prov": [],
+        "orig": "2. Mandatory Carrier Notification SLA",
+        "text": "2. Mandatory Carrier Notification SLA",
+        "level": 1
+      },
+      {
+        "self_ref": "#/texts/6",
+        "parent": {
+          "$ref": "#/body"
+        },
+        "children": [],
+        "content_layer": "body",
+        "label": "text",
+        "prov": [],
+        "orig": "Insured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%.",
+        "text": "Insured MUST notify the carrier's 24/7 Incident Response Desk within 24 hours of discovering any confirmed security breach or unauthorized encryption event. Failure to notify within 24 hours may reduce coverage eligibility by 20%."
+      }
+    ],
+    "pictures": [],
+    "tables": [],
+    "key_value_items": [],
+    "form_items": [],
+    "pages": {}
+  }
+}
