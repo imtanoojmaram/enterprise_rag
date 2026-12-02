@@ -12,16 +12,14 @@ The production-scale design (Part B) is in [ARCHITECTURE.md](ARCHITECTURE.md).
 - **Evaluation:** Recall@10, MRR@10, claim entailment rate, DeepEval rubric scores for abstention and conflict handling, ACL retrieval checks, and p50/p95 latency.
 
 
-## 1. Get the repository
+## 1. Clone the repository
 
 On Windows PowerShell (or an equivalent terminal), clone the submitted repository and enter its root directory:
 
 ```powershell
-git clone https://github.com/OWNER/REPO.git enterprise-rag
+git clone <HTTP repo link> enterprise-rag
 cd enterprise-rag
 ```
-
-**Run all commands below from the repository root** (the directory containing `eval.py` and `sample_dataset/`).
 
 ## 2. Prerequisites and installation
 
